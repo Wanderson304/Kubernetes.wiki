@@ -10,8 +10,6 @@ Associado a [Azure DevOps](https://github.com/Wanderson304/Azure-DevOps-/wiki/AK
 Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/Forma%C3%A7%C3%A3o) <br>
 
-[Home](https://github.com/Wanderson304/Kubernetes/wiki/Forma%C3%A7%C3%A3o) <br>
-
 1.1- [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 1.2 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - 01:00:00 <br>
 1.3 - [Curso de Introdução ao Kubernetes](https://www.youtube.com/playlist?list=PLXzx948cNtr8XI5JBemHT9OWuYSPNUtXs) <br>
