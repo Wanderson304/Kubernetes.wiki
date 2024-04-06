@@ -10,10 +10,11 @@ Associado a [Azure DevOps](https://github.com/Wanderson304/Azure-DevOps-/wiki/AK
 Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/Forma%C3%A7%C3%A3o) <br>
 
-1.1- [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
+1.1 - [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 1.2 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - 01:00:00 <br>
 1.3 - [Curso de Introdução ao Kubernetes](https://www.youtube.com/playlist?list=PLXzx948cNtr8XI5JBemHT9OWuYSPNUtXs) <br>
 
+2.1 - [Introdução ao Kubernetes: Um Guia de Referência Rápida do kubectl](https://www.digitalocean.com/community/cheatsheets/getting-started-with-kubernetes-a-kubectl-cheat-sheet-pt) <br>
 2.2 - [Tutorial do Kubernetes para 2024: Aprendendo os fundamentos do gerenciamento eficaz de contêineres](https://www.hostinger.com/tutorials/kubernetes-tutorial?ppc_campaign=google_search_generic_hosting_all&bidkw=defaultkeyword&lo=9100141&gad_source=1&gclid=Cj0KCQjw5cOwBhCiARIsAJ5njuYOraMrD9CcGWRGUiYyCA2XsaINu3qBi9knKm4Suv6bYMw62eloMMsaAkRJEALw_wcB) <br>
 2.3 - [Kubernetes do Zero a Produção](https://www.youtube.com/watch?v=oxWEVQP5_Rg) <br>
 3 - [LIVE - SUPER AULÃO DESCOMPLICANDO O KUBERNETES](https://www.youtube.com/watch?v=zz1p3gjyHgc) <br>
