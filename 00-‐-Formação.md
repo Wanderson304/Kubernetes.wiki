@@ -35,7 +35,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki](https:
 11.3 - [Kubernetes: dicas e truques para o dia a dia | 3a edição](https://www.youtube.com/watch?v=AMxa1hBoHbQ) <br>
 11.4 - [Kubernetes: dicas e truques para o dia a dia | 4a edição](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V) <br>
 11.5 - [Kubernetes Complete Course In 10 Hours](https://www.youtube.com/watch?v=toLAU_QPF6o) <br>
-
+11.6 - [Mutirão Kubernetes](https://www.youtube.com/watch?v=GjndoO8KfOo&list=PLf-O3X2-mxDli3suNEnRquFyKYdrFLm3t) <br>
 
 **COmandos do dia a dia**
 
