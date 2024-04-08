@@ -36,6 +36,12 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki](https:
 11.4 - [Kubernetes: dicas e truques para o dia a dia | 4a edição](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V) <br>
 11.5 - [Kubernetes Complete Course In 10 Hours](https://www.youtube.com/watch?v=toLAU_QPF6o) <br>
 11.6 - [Mutirão Kubernetes](https://www.youtube.com/watch?v=GjndoO8KfOo&list=PLf-O3X2-mxDli3suNEnRquFyKYdrFLm3t) <br>
+12.7 - [Deploy no Kubernetes da maneira certa | Pods, ReplicaSets, Deployments e Services Explicados!](https://www.youtube.com/watch?v=9BP48rYQaIY) <br>
+
+13.1 - [CKA - Administrador de Kubernetes](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/) <br>
+13.2 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.udemy.com/course/certified-kubernetes-application-developer/?couponCode=2021PM25) <br>
+13.3 - [CKS - Especialista em Segurança de Kubernetes I](https://www.udemy.com/course/certified-kubernetes-security-specialist-cks-exam/?couponCode=2021PM25) <br>
+13.4 - [CKS - Especialista em Segurança de Kubernetes II](https://www.udemy.com/course/certified-kubernetes-security-specialist-certification/) <br>
 
 **COmandos do dia a dia**
 
