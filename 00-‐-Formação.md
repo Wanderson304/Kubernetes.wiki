@@ -9,6 +9,7 @@
 Associado a [Azure DevOps](https://github.com/Wanderson304/Azure-DevOps-/wiki/AKS-(Servi%C3%A7o-de-Kubernetes-do-Azure)) <br>
 Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o)) <br>
+Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 1.1 - [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 1.2 - [Curso de Introdução ao Kubernetes](https://www.youtube.com/playlist?list=PLXzx948cNtr8XI5JBemHT9OWuYSPNUtXs) - OK<br>
