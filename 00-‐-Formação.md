@@ -38,6 +38,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 11.5 - [Kubernetes Complete Course In 10 Hours](https://www.youtube.com/watch?v=toLAU_QPF6o) <br>
 11.6 - [Mutirão Kubernetes](https://www.youtube.com/watch?v=GjndoO8KfOo&list=PLf-O3X2-mxDli3suNEnRquFyKYdrFLm3t) <br>
 12.7 - [Deploy no Kubernetes da maneira certa | Pods, ReplicaSets, Deployments e Services Explicados!](https://www.youtube.com/watch?v=9BP48rYQaIY) <br>
+12.8 - [Deploy Avançado no Kubernetes](https://www.youtube.com/watch?v=uJmjI52a_-0) <br>
 
 13.1 - [CKA - Administrador de Kubernetes](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/) <br>
 13.2 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.udemy.com/course/certified-kubernetes-application-developer/?couponCode=2021PM25) <br>
