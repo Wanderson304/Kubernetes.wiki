@@ -59,6 +59,10 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 [É por isso que o Kubernetes é utilizado em grandes projetos.](https://www.youtube.com/watch?v=4GIKPOhyQv0) <br>
 [**KIND - DESENVOLVIMENTO LOCAL COM KUBERNETES**](https://www.vivaolinux.com.br/dica/kind-Desenvolvimento-Local-com-Kubernetes) <br>
 
+[Implante um cluster do Kubernetes com gerenciamento automático de DNS para vários ambientes](https://docs.oracle.com/pt-br/solutions/deploy-oke-automatic-dns/index.html#GUID-8415820B-114F-4998-B349-7B31BC514852) <br>
+[Running Data Center products on a Kubernetes cluster](https://confluence.atlassian.com/enterprise/running-data-center-products-on-a-kubernetes-cluster-1071820902.html) <br>
+[Ingress Kubernetes – Como funciona e como implementar](https://saveincloud.com/pt/blog/containers/ingress-kubernetes-como-funciona-e-realiza-a-implementacao/) <br>
+
 **Certificação**
 
 _01 - Certified Kubernetes Administrator_
