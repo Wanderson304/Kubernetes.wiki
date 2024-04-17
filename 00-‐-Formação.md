@@ -11,6 +11,7 @@ Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/0-Forma
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o)) <br>
 Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
+0.0 - [Construa um ambiente Kubernetes de ponta a ponta em alguns cliques](https://community.cisco.com/t5/artigos-de-cloud-native/v%C3%ADdeo-construa-um-ambiente-kubernetes/ta-p/4665678) <br>
 1.1 - [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 1.2 - [Curso de Introdução ao Kubernetes](https://www.youtube.com/playlist?list=PLXzx948cNtr8XI5JBemHT9OWuYSPNUtXs) - OK<br>
 1.3 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - 00:00:00 <br>
