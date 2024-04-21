@@ -59,6 +59,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 [INICIATIVA KUBERNETES](https://www.youtube.com/watch?v=8cy4xh3XyFg&list=PLZfrXScDmaiPFK2CE6QC-k4AzSCTj9WwY) <br>
 [É por isso que o Kubernetes é utilizado em grandes projetos.](https://www.youtube.com/watch?v=4GIKPOhyQv0) <br>
 [**KIND - DESENVOLVIMENTO LOCAL COM KUBERNETES**](https://www.vivaolinux.com.br/dica/kind-Desenvolvimento-Local-com-Kubernetes) <br>
+[Design, Implement and Deploy Kubernetes Cluster from Scratch](https://www.udemy.com/course/design-implement-and-deploy-kubernetes-cluster-from-scratch/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.EN_cc.BR&utm_term=_._ag_119370706961_._ad_658067503890_._kw__._de_c_._dm__._pl__._ti_dsa-45211625058_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjw8pKxBhD_ARIsAPrG45nXpf5jmqd0EpHA3O6maMRVcDaR6orC_aNbKkCYWb9YzAA3v56sNgsaAtIhEALw_wcB&couponCode=2021PM25) <br>
 
 [Implante um cluster do Kubernetes com gerenciamento automático de DNS para vários ambientes](https://docs.oracle.com/pt-br/solutions/deploy-oke-automatic-dns/index.html#GUID-8415820B-114F-4998-B349-7B31BC514852) <br>
 [Running Data Center products on a Kubernetes cluster](https://confluence.atlassian.com/enterprise/running-data-center-products-on-a-kubernetes-cluster-1071820902.html) <br>
