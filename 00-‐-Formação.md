@@ -15,6 +15,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 0.2 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - 00:32:00 <br>
 0.3 - [Orquestração de containers com Kubernetes](https://cursos.alura.com.br/formacao-kubernetes) - ... <br>
 0.4 - [Construa um ambiente Kubernetes de ponta a ponta em alguns cliques](https://community.cisco.com/t5/artigos-de-cloud-native/v%C3%ADdeo-construa-um-ambiente-kubernetes/ta-p/4665678) <br>
+0.5 - [Como criar pipeline CI/CD com Jenkins e Kubernetes](https://www.youtube.com/watch?v=PxdsFL4NDfM&t=27s) <br>
 
 1.1 - [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 1.2 - [Curso de Introdução ao Kubernetes](https://www.youtube.com/playlist?list=PLXzx948cNtr8XI5JBemHT9OWuYSPNUtXs) - OK<br>
@@ -33,6 +34,8 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 8.2 - [Kubernetes: Colocando dois microsserviços em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs&t=2s) <br>
 9 - [Orquestração de Containers com Kubernetes](https://www.udemy.com/course/orquestracao-de-containers-com-kubernetes/) <br>
 10 - [Desenvimento contínuo com Kubernetes e Skaffold](https://www.youtube.com/watch?v=b2OGAxBtHVA) <br>
+10.1 - [Como iniciar com Helm no Kubernetes](https://www.youtube.com/watch?v=O1j6s4XU4S0&t=9s) <br>
+10.1 - [Deploy no Kubernetes da maneira certa | Pods, ReplicaSets, Deployments e Services Explicados!](https://www.youtube.com/watch?v=9BP48rYQaIY&t=880s) <br>
 11 - [Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=2021PM25) <br>
 
 11.1 - [Kubernetes: dicas e truques para o dia a dia | 1a edição](https://www.youtube.com/watch?v=CY33zxmmaoU&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=2) <br>
