@@ -8,7 +8,7 @@
 
 Associado a [Azure DevOps](https://github.com/Wanderson304/Azure-DevOps-/wiki/AKS-(Servi%C3%A7o-de-Kubernetes-do-Azure)) <br>
 Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/AKS) <br>
-Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o)) <br>
+Associado a [GCP](https://github.com/Wanderson304/GCP-Geral/wiki/4-%E2%80%90-(GKE)-Google-Kubernetes-Engine) <br>
 Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 0.0 - [Primeiro Deploy em Kubernets](https://kubernetes.io/pt-br/docs/tutorials/hello-minikube/) - [[TOP]] - OK<br>
