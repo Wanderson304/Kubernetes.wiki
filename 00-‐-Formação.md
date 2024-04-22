@@ -12,7 +12,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki](https:
 Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 0.0 - [Primeiro Deploy em Kubernets](https://kubernetes.io/pt-br/docs/tutorials/hello-minikube/) - [[TOP]] - OK<br>
-0.0 - [https://cursos.alura.com.br/formacao-kubernetes](https://cursos.alura.com.br/formacao-kubernetes) <br>
+0.0 - [Orquestração de containers com Kubernetes](https://cursos.alura.com.br/formacao-kubernetes) - ... <br>
 0.0 - [Construa um ambiente Kubernetes de ponta a ponta em alguns cliques](https://community.cisco.com/t5/artigos-de-cloud-native/v%C3%ADdeo-construa-um-ambiente-kubernetes/ta-p/4665678) <br>
 1.1 - [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 1.2 - [Curso de Introdução ao Kubernetes](https://www.youtube.com/playlist?list=PLXzx948cNtr8XI5JBemHT9OWuYSPNUtXs) - OK<br>
