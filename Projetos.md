@@ -5,5 +5,4 @@
 [Kubernetes CI/CD Pipeline Using Jenkins | DevOps Tutorial/Project - 2023](https://www.youtube.com/watch?v=q4g7KJdFSn0) <br>
 [Deploying Java Applications with Docker and Kubernetes | DevOps Project](https://www.youtube.com/watch?v=0GgBi8yNQT4) <br>
 [Complete Real-time Deployment on Kubernetes cluster using jenkins CI/CD final Video | HandsOn Lab.](https://www.youtube.com/watch?v=eaGTtDW-dAM) <br>
-
 [Configuração Perfeita de Aplicações no Kubernetes | Docker e Kubernetes para Devs](https://www.youtube.com/watch?v=nV1otc3cJoQ) <br>
