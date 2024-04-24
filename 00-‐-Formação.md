@@ -73,11 +73,20 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 **Certificação**
 
-_01 - Certified Kubernetes Administrator_
+_01 - CKA - Certified Kubernetes Administrator_ <br>
 
 [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
 [Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
 
+_02 - CKAD - Certified Kubernetes Application Developer_ <br>
+
+[????]() <br>
+[????]() <br>
+
+_03 - CKS - Certified Kubernetes Security Specialist_ <br>
+
+[????]() <br>
+[????]() <br>
 
 
 
