@@ -71,7 +71,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 [Running Data Center products on a Kubernetes cluster](https://confluence.atlassian.com/enterprise/running-data-center-products-on-a-kubernetes-cluster-1071820902.html) <br>
 [Ingress Kubernetes – Como funciona e como implementar](https://saveincloud.com/pt/blog/containers/ingress-kubernetes-como-funciona-e-realiza-a-implementacao/) <br>
 
-**Certificação**
+**Certificações**
 
 _01 - CKA - Certified Kubernetes Administrator_ <br>
 
