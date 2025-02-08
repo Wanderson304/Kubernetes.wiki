@@ -12,3 +12,7 @@
 
 Iniciar o kubernees com memória definida
 - minikube start --memory=2200mb
+
+Iniciar o Kuberntes com user Root
+- minikube start --force
+
