@@ -62,7 +62,9 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 **Outros**
 
+[17 práticas recomendadas do Kubernetes que todo desenvolvedor deve conhecer](https://spacelift.io/blog/kubernetes-best-practices) <br>
 [26 principais ferramentas Kubernetes para seu ecossistema K8s em 2025](https://spacelift.io/blog/kubernetes-tools#2-kubectl) - [[TOP]]<br>
+
 [Tutorial do Kubernetes para iniciantes: conceitos básicos](https://spacelift.io/blog/kubernetes-tutorial) <br>
 [**SÉRIES Kubernetes: dicas e truques para o dia a dia**](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=1&t=0s) <br>
 [INICIATIVA KUBERNETES](https://www.youtube.com/watch?v=8cy4xh3XyFg&list=PLZfrXScDmaiPFK2CE6QC-k4AzSCTj9WwY) <br>
