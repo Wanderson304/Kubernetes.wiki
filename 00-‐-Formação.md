@@ -11,7 +11,7 @@ Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/AKS) <b
 Associado a [GCP](https://github.com/Wanderson304/GCP-Geral/wiki/4-%E2%80%90-(GKE)-Google-Kubernetes-Engine) <br>
 Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
-0.0 - [Start com Kubernetes](https://spacelift.io/blog/kubernetes-tutorial) - ... <br>
+0.0 - [Start com Kubernetes](https://spacelift.io/blog/kubernetes-tutorial) [[Base]] - ... <br>
 0.1 - [Primeiro Deploy em Kubernets](https://kubernetes.io/pt-br/docs/tutorials/hello-minikube/) - [[TOP]] - OK<br>
 0.2 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - OK <br>
 0.3 - [Orquestração de containers com Kubernetes](https://cursos.alura.com.br/formacao-kubernetes) - OK <br>
