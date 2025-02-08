@@ -61,6 +61,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 **Outros**
 
+[Tutorial do Kubernetes para iniciantes: conceitos básicos](https://spacelift.io/blog/kubernetes-tutorial) <br>
 [**SÉRIES Kubernetes: dicas e truques para o dia a dia**](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=1&t=0s) <br>
 [INICIATIVA KUBERNETES](https://www.youtube.com/watch?v=8cy4xh3XyFg&list=PLZfrXScDmaiPFK2CE6QC-k4AzSCTj9WwY) <br>
 [É por isso que o Kubernetes é utilizado em grandes projetos.](https://www.youtube.com/watch?v=4GIKPOhyQv0) <br>
