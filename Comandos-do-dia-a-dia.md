@@ -6,16 +6,19 @@
 **Comandos**
 
 Criar um pod <br>
-_kubectl tun [nome] --[imagem_docker]_
+kubectl tun [nome] --[imagem_docker]
 
 Exibir Pods criados <br>
-_kubectl get pods_
+kubectl get pods
 
 Exibir status dos Pods em tempo real <br>
-_kubectl get pods --watch_ - [[Para sair do modo watch pressione Ctr + C]] <br>
+kubectl get pods --watch - [[Para sair do modo watch pressione Ctr + C]] <br>
 
 Realizar um deploy <br>
-_kubectl apply -f seu_arquivo.yaml_
+kubectl apply -f seu_arquivo.yaml
+
+Lista os podes <br>
+kubectl get pods
 
 
 
