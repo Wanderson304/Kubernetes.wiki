@@ -14,6 +14,9 @@ _kubectl get pods_
 Exibir status dos Pods em tempo real <br>
 _kubectl get pods --watch_ - [[Para sair do modo watch pressione Ctr + C]] <br>
 
+Realizar um deploy <br>
+_kubectl apply -f seu_arquivo.yaml_
+
 
 
 
