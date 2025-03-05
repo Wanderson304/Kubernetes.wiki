@@ -57,7 +57,9 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 13.3 - [CKS - Especialista em Segurança de Kubernetes I](https://www.udemy.com/course/certified-kubernetes-security-specialist-cks-exam/?couponCode=2021PM25) <br>
 13.4 - [CKS - Especialista em Segurança de Kubernetes II](https://www.udemy.com/course/certified-kubernetes-security-specialist-certification/) <br>
 
-**COmandos do dia a dia**
+Foque em [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <br>
+
+**Comandos do dia a dia**
 
 [???]() <br>
 [???]() <br>
