@@ -14,7 +14,7 @@ kubectl get pods
 Exibir status dos Pods em tempo real <br>
 kubectl get pods --watch - [[Para sair do modo watch pressione Ctr + C]] <br>
 
-Realizar um deploy <br>
+Criar um pod, um deployment ou service a partir de um arquivo yml: <br>
 kubectl apply -f seu_arquivo.yaml
 
 Lista os pods <br>
