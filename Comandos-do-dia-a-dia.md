@@ -17,7 +17,7 @@ kubectl get pods --watch - [[Para sair do modo watch pressione Ctr + C]] <br>
 Realizar um deploy <br>
 kubectl apply -f seu_arquivo.yaml
 
-Lista os podes <br>
+Lista os pods <br>
 kubectl get pods
 
 
