@@ -61,8 +61,7 @@ Foque em [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <b
 
 **Comandos do dia a dia**
 
-[???]() <br>
-[???]() <br>
+[Comandos](https://github.com/Wanderson304/Kubernetes/wiki/Comandos-do-dia-a-dia) <br>
 
 **Outros**
 
