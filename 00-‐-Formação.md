@@ -3,7 +3,6 @@
 **Kubernetes**
 
 [Doc Kubernetes](https://kubernetes.io/pt-br/docs/home/) <br>
-[Doc Kubernetes Kinds](https://kind.sigs.k8s.io/) <br> 
 [Doc Kubernetes Labs ](https://labs.play-with-k8s.com/)- [[Laboratório On-line de Kubernetes]] <br>
 
 Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-Treinamentos) <br>
