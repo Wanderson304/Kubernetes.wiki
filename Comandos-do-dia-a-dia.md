@@ -20,7 +20,7 @@ kubectl apply -f seu_arquivo.yaml
 Lista os pods <br>
 kubectl get pods
 
-Exibir informações de ip dos pods <br>
+Exibir informações de ip e versões dos pods <br>
 kubectl get po -o wide
 
 
