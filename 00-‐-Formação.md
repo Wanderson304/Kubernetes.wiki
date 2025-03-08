@@ -77,23 +77,3 @@ Siga para [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <
 [Implante um cluster do Kubernetes com gerenciamento automático de DNS para vários ambientes](https://docs.oracle.com/pt-br/solutions/deploy-oke-automatic-dns/index.html#GUID-8415820B-114F-4998-B349-7B31BC514852) <br>
 [Running Data Center products on a Kubernetes cluster](https://confluence.atlassian.com/enterprise/running-data-center-products-on-a-kubernetes-cluster-1071820902.html) <br>
 [Ingress Kubernetes – Como funciona e como implementar](https://saveincloud.com/pt/blog/containers/ingress-kubernetes-como-funciona-e-realiza-a-implementacao/) <br>
-
-**Certificações**
-
-_01 - CKA - Certified Kubernetes Administrator_ <br>
-
-[Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
-[Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
-
-_02 - CKAD - Certified Kubernetes Application Developer_ <br>
-
-[????]() <br>
-[????]() <br>
-
-_03 - CKS - Certified Kubernetes Security Specialist_ <br>
-
-[????]() <br>
-[????]() <br>
-
-
-
