@@ -9,3 +9,10 @@
 
 ![image](https://github.com/user-attachments/assets/48e48e44-7257-4328-a048-31591cad51aa) <br>
 Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br>
+
+**Modelos de arquiteturas**
+
+[]() <br>
+[]() <br>
+[]() <br>
+
