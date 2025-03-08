@@ -2,5 +2,13 @@
 
 [Doc Services, Load Balancing, and Networking](https://kubernetes.io/docs/concepts/services-networking/) <br>
 [Doc Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) <br>
+[Doc portas e protocolos](https://kubernetes.io/docs/reference/networking/ports-and-protocols/) <br>
 
 [Kubernetes Network Policy – Guide with Examples](https://spacelift.io/blog/kubernetes-network-policy) <br>
+
+**Acesso externo/port-forward/binding**
+
+[How does kubectl port-forward create a connection?](https://stackoverflow.com/questions/51468491/how-does-kubectl-port-forward-create-a-connection) - [[TOP]] <br>
+[Como usar Forward Ports In Kubernetes](https://www.warp.dev/terminus/forward-ports-in-kubernetes?gad_source=1&gclid=Cj0KCQiA8q--BhDiARIsAP9tKI2iXL0I8aaBrJ6kDIvEJIYoKalCkWKvioPBAHik5Cjo2YOGal1nZ58aAvEiEALw_wcB) - Acessar app de fora do Host local <br>
+[Como usar Forward Ports In Kubernetes II](https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/) - Acessar app de fora do Host local <br>
+[kubectl port-forward deve permitir vinculação/escuta de outras interfaces](https://github.com/kubernetes/kubernetes/issues/36152) <br>
