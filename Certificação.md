@@ -20,4 +20,16 @@
 01 - [CKS - Especialista em Segurança de Kubernetes](https://www.linuxtips.io/course/certificacao-cks-do-kubernetes) <br>
 02 - [????]() <br>
 
+**KCNA - Kubernetes and Cloud Native Associate**
+
+01 - [????]() <br>
+02 - [????]() <br>
+
+**KCSA - Associado de segurança nativo do Kubernetes e da nuvem**
+
+01 - [????]() <br>
+02 - [????]() <br>
+
+
+
 
