@@ -27,6 +27,8 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.8 - [Intensivo Kubernetes: Do zero ao Deploy na AWS](https://www.youtube.com/watch?v=cDFcrusO3ak) - ... <br>
 1.9 - [Kuberntes Matheus Miller](https://web.telegram.org/a/#-1002362436367) <br>
 
+Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
+
 2.1 - [Introdução ao Kubernetes: Um Guia de Referência Rápida do kubectl](https://www.digitalocean.com/community/cheatsheets/getting-started-with-kubernetes-a-kubectl-cheat-sheet-pt) <br>
 2.2 - [Tutorial do Kubernetes para 2024: Aprendendo os fundamentos do gerenciamento eficaz de contêineres](https://www.hostinger.com/tutorials/kubernetes-tutorial?ppc_campaign=google_search_generic_hosting_all&bidkw=defaultkeyword&lo=9100141&gad_source=1&gclid=Cj0KCQjw5cOwBhCiARIsAJ5njuYOraMrD9CcGWRGUiYyCA2XsaINu3qBi9knKm4Suv6bYMw62eloMMsaAkRJEALw_wcB) <br>
 2.3 - [Kubernetes do Zero a Produção](https://www.youtube.com/watch?v=oxWEVQP5_Rg) <br>
@@ -41,6 +43,8 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 10.1 - [Deploy no Kubernetes da maneira certa | Pods, ReplicaSets, Deployments e Services Explicados!](https://www.youtube.com/watch?v=9BP48rYQaIY&t=880s) <br>
 11 - [Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=2021PM25) <br>
 
+Siga para certificação - [CKA - Kubernetes Administrator](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
+
 11.1 - [Kubernetes: dicas e truques para o dia a dia | 1a edição](https://www.youtube.com/watch?v=CY33zxmmaoU&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=2) <br>
 11.2 - [Kubernetes: dicas e truques para o dia a dia | 2a edição](https://www.youtube.com/watch?v=c2JpJCiDY1M&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=1) <br>
 11.3 - [Kubernetes: dicas e truques para o dia a dia | 3a edição](https://www.youtube.com/watch?v=AMxa1hBoHbQ) <br>
@@ -51,10 +55,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 12.8 - [Deploy Avançado no Kubernetes](https://www.youtube.com/watch?v=uJmjI52a_-0) <br>
 12.9 - [Kubernetes: dicas e truques para o dia a dia | Série](https://www.youtube.com/watch?v=1qkhrd8zXV4&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V) <br>
 
-13.1 - [CKA - Administrador de Kubernetes](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/) <br>
-13.2 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.udemy.com/course/certified-kubernetes-application-developer/?couponCode=2021PM25) <br>
-13.3 - [CKS - Especialista em Segurança de Kubernetes I](https://www.udemy.com/course/certified-kubernetes-security-specialist-cks-exam/?couponCode=2021PM25) <br>
-13.4 - [CKS - Especialista em Segurança de Kubernetes II](https://www.udemy.com/course/certified-kubernetes-security-specialist-certification/) <br>
+Siga para certificação - [CKAD - Kubernetes Application Developer](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
 Siga para [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <br>
 
