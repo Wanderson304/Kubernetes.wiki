@@ -13,6 +13,7 @@
 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
 02 - [Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
+03 - [CKA - Administrador de Kubernetes](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/) <br>
 
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
