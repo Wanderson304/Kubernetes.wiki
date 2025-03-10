@@ -5,11 +5,10 @@
 **KCNA - Kubernetes and Cloud Native Associate** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) <br>
 
-01 - [????]() <br>
-02 - [????]() <br>
+01 - [Kubernetes and Cloud Native Associate (KCNA) + Practice Exam](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-practice-exams/?couponCode=ST1MT31025G3) <br>
 
-01 - [Simulado 01]() <br>
-02 - [Simulado 02]() <br>
+01 - [Simulado 01](https://www.udemy.com/course/pe-k8s-kcna/?couponCode=ST1MT31025G3) <br>
+02 - [Simulado 02](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-exam-prep2024/?srsltid=AfmBOopoUU8FIbpli8EczQtKzTix_ndy3MhjBShzV6hBodo1RfGSM_L2&couponCode=ST1MT31025G3) <br>
 
 **CKA - Kubernetes Administrator** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) <br>
