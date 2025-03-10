@@ -41,11 +41,9 @@
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) <br>
 
 01 - [CKS - Especialista em Segurança de Kubernetes](https://www.linuxtips.io/course/certificacao-cks-do-kubernetes) <br>
-02 - [CKS - Especialista em Segurança de Kubernetes I](https://www.udemy.com/course/certified-kubernetes-security-specialist-cks-exam/?couponCode=2021PM25) <br>
-03 - [CKS - Especialista em Segurança de Kubernetes II](https://www.udemy.com/course/certified-kubernetes-security-specialist-certification/) <br>
 
-01 - [Simulado 01]() <br>
-02 - [Simulado 02]() <br>
+01 - [Simulado 01](https://www.udemy.com/course/certified-kubernetes-security-specialist-cks-exam/?couponCode=2021PM25) <br>
+02 - [Simulado 02](https://www.udemy.com/course/certified-kubernetes-security-specialist-certification/) <br>
 
 
 
