@@ -17,7 +17,7 @@
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
 
-**CKAD - Desenvolvedor de Aplicações Kubernetes**  <br>
+**CKAD - Kubernetes Application Developer**  <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) <br>
 
 01 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.linuxtips.io/course/certificacao-ckad-do-kubernetes) <br>
