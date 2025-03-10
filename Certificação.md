@@ -8,6 +8,9 @@
 01 - [????]() <br>
 02 - [????]() <br>
 
+01 - [Simulado 01]() <br>
+02 - [Simulado 02]() <br>
+
 **CKA - Kubernetes Administrator** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) <br>
 
@@ -22,7 +25,10 @@
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) <br>
 
 01 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.linuxtips.io/course/certificacao-ckad-do-kubernetes) <br>
-02 - [????]() <br>
+02 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.udemy.com/course/certified-kubernetes-application-developer/?couponCode=2021PM25) <br>
+
+01 - [Simulado 01]() <br>
+02 - [Simulado 02]() <br>
 
 **KCSA - Kubernetes and Cloud Native Security Associate** <br>
 [Saiba Mais]() <br>
@@ -36,7 +42,11 @@
 01 - [CKS - Especialista em Segurança de Kubernetes](https://www.linuxtips.io/course/certificacao-cks-do-kubernetes) <br>
 02 - [????]() <br>
 
+01 - [CKS - Especialista em Segurança de Kubernetes I](https://www.udemy.com/course/certified-kubernetes-security-specialist-cks-exam/?couponCode=2021PM25) <br>
+02 - [CKS - Especialista em Segurança de Kubernetes II](https://www.udemy.com/course/certified-kubernetes-security-specialist-certification/) <br>
 
+01 - [????]() <br>
+02 - [????]() <br>
 
 
 
