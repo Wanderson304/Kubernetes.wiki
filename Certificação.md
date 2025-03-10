@@ -33,8 +33,9 @@
 **KCSA - Kubernetes and Cloud Native Security Associate** <br>
 [Saiba Mais]() <br>
 
-01 - [????]() <br>
-02 - [????]() <br>
+01 - [Kubernetes and Cloud Native Security Associate - KCSA | 2025](https://www.udemy.com/course/kubernetes-and-cloud-native-security-associate-kcsa/?srsltid=AfmBOoovChPB1gEFnKsHQJ188X8WrxWMpzTVBv2IhGzaFaapIFYxVAdZ&couponCode=ST1MT31025G3) <br>
+02 - [Kubernetes and Cloud Native Security Associate - KCSA](https://www.udemy.com/course/kcsa-kubernetes-and-cloud-native-security-associate/?srsltid=AfmBOoqauQ940KEH2-vGprQM_OLnTO3g_boh5lfz48H_Ay_YBdx6fZJA&couponCode=ST1MT31025G3) <br>
+03 - [Kubernetes Cloud Security Associate KCSA with Practice Tests](https://www.udemy.com/course/kubernetes-cloud-security-associate-kcsa-with-practice-tests/?couponCode=ST1MT31025G3) <br>
 
 **CKS - Kubernetes Security Specialist** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) <br>
