@@ -23,13 +23,13 @@
 01 - [CKAD - Desenvolvedor de Aplicações Kubernetes](https://www.linuxtips.io/course/certificacao-ckad-do-kubernetes) <br>
 02 - [????]() <br>
 
-**KCSA - Associado de segurança nativo do Kubernetes e da nuvem** <br>
+**KCSA - Kubernetes and Cloud Native Security Associate** <br>
 [Saiba Mais]() <br>
 
 01 - [????]() <br>
 02 - [????]() <br>
 
-**CKS - Especialista em Segurança de Kubernetes** <br>
+**CKS - Kubernetes Security Specialist** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) <br>
 
 01 - [CKS - Especialista em Segurança de Kubernetes](https://www.linuxtips.io/course/certificacao-cks-do-kubernetes) <br>
