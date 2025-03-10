@@ -1,5 +1,7 @@
 **Certificação**
 
+[Guia para Certificação Kubernetes em 2025: Caminho, Exames e Custo](https://spacelift.io/blog/kubernetes-certification) <br>
+
 **CKA - Administrador de Kubernetes**
 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
