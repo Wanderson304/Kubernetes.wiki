@@ -8,7 +8,7 @@
 01 - [????]() <br>
 02 - [????]() <br>
 
-**CKA - Administrador de Kubernetes** <br>
+**CKA - Kubernetes Administrator** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) <br>
 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
