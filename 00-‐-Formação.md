@@ -28,7 +28,6 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.9 - [Kuberntes Matheus Miller](https://web.telegram.org/a/#-1002362436367) <br>
 
 Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br> 
-Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
 2.1 - [Introdução ao Kubernetes: Um Guia de Referência Rápida do kubectl](https://www.digitalocean.com/community/cheatsheets/getting-started-with-kubernetes-a-kubectl-cheat-sheet-pt) <br>
 2.2 - [Tutorial do Kubernetes para 2024: Aprendendo os fundamentos do gerenciamento eficaz de contêineres](https://www.hostinger.com/tutorials/kubernetes-tutorial?ppc_campaign=google_search_generic_hosting_all&bidkw=defaultkeyword&lo=9100141&gad_source=1&gclid=Cj0KCQjw5cOwBhCiARIsAJ5njuYOraMrD9CcGWRGUiYyCA2XsaINu3qBi9knKm4Suv6bYMw62eloMMsaAkRJEALw_wcB) <br>
@@ -36,6 +35,9 @@ Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https:
 3 - [LIVE - SUPER AULÃO DESCOMPLICANDO O KUBERNETES](https://www.youtube.com/watch?v=zz1p3gjyHgc) <br>
 4 - [KUBERNETES 2021 - De NOVATO a PRO! (CURSO COMPLETO)](https://www.youtube.com/watch?v=DCoBcpOA7W4)<br>
 5 - [Kubernetes: Colocando dois microservices em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs)<br>
+
+Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
+
 8.1 - [Live completas de Kubernetes](https://www.youtube.com/watch?v=JF6SVN-Mwhc&list=PLZfrXScDmaiPO9lShSfMuSDgEV5OdB1x-) <br>
 8.2 - [Kubernetes: Colocando dois microsserviços em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs&t=2s) <br>
 9 - [Orquestração de Containers com Kubernetes](https://www.udemy.com/course/orquestracao-de-containers-com-kubernetes/) <br>
