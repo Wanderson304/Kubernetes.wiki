@@ -43,7 +43,7 @@ Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https:
 9 - [Orquestração de Containers com Kubernetes](https://www.udemy.com/course/orquestracao-de-containers-com-kubernetes/) <br>
 10 - [Desenvimento contínuo com Kubernetes e Skaffold](https://www.youtube.com/watch?v=b2OGAxBtHVA) <br>
 
-Siga para certificação/Curso - [Scaling Cloud Native Applications with KEDA (LFEL1014)]()
+Siga para certificação/Curso - [Scaling Cloud Native Applications with KEDA (LFEL1014)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o)
 
 10.1 - [Como iniciar com Helm no Kubernetes](https://www.youtube.com/watch?v=O1j6s4XU4S0&t=9s) <br>
 10.1 - [Deploy no Kubernetes da maneira certa | Pods, ReplicaSets, Deployments e Services Explicados!](https://www.youtube.com/watch?v=9BP48rYQaIY&t=880s) <br>
