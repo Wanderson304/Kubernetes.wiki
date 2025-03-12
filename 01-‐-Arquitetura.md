@@ -1,6 +1,7 @@
 **Arquitetura**
 
 [Doc Arquitetura do Kubernetes](https://kubernetes.io/pt-br/docs/concepts/architecture/) <br>
+[Doc Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/) <br>
 
 [KUBERNETES aprenda e comece a ARQUITETAR AGORA mesmo](https://www.youtube.com/watch?v=XjaqTqm7g58) <br>
 [Kubernetes - Entendendo sua arquitetura e seus módulos](https://www.youtube.com/watch?v=xPFAS-hIR1k) <br>
