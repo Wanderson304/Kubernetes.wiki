@@ -1,6 +1,7 @@
 **Certificação**
 
 [Guia para Certificação Kubernetes em 2025: Caminho, Exames e Custo](https://spacelift.io/blog/kubernetes-certification) <br>
+[Certificações em Kubernetes: iniciativas gratuitas, exames pagos | DevOps Experience - Janeiro-2025](https://renatogroffe.medium.com/certifica%C3%A7%C3%B5es-em-kubernetes-iniciativas-gratuitas-exames-pagos-devops-experience-janeiro-2025-7976b5e87421) <br>
 
 **Introduction to Kubernetes (LFS158)**<br>
 [Saiba mais](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
