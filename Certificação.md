@@ -7,7 +7,7 @@
 
 01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
 
-**Scaling Cloud Native Applications with KEDA** <br>
+**Scaling Cloud Native Applications with KEDA (LFEL1014)** <br>
 [Saina mais](https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/) <br>
 
 01 - [Siga para o curso]() <br>
