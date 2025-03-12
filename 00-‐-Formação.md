@@ -27,7 +27,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.8 - [Intensivo Kubernetes: Do zero ao Deploy na AWS](https://www.youtube.com/watch?v=cDFcrusO3ak) - 00:31:00 <br>
 1.9 - [Kuberntes Matheus Miller](https://web.telegram.org/a/#-1002362436367) <br>
 
-Siga para certificação - [Introduction to Kubernetes (LFS158)]() <br> 
+Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br> 
 Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
 2.1 - [Introdução ao Kubernetes: Um Guia de Referência Rápida do kubectl](https://www.digitalocean.com/community/cheatsheets/getting-started-with-kubernetes-a-kubectl-cheat-sheet-pt) <br>
