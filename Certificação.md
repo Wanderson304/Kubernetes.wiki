@@ -2,7 +2,7 @@
 
 [Guia para Certificação Kubernetes em 2025: Caminho, Exames e Custo](https://spacelift.io/blog/kubernetes-certification) <br>
 
-**Introduction to Kubernetes (LFS158) <br>
+**Introduction to Kubernetes (LFS158)**<br>
 [Saiba mais](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
 
 01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
