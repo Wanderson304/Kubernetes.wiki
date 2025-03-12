@@ -7,3 +7,13 @@
 **HPA - Horizontal Pod Autoscaling**
 
 [Doc HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) <br>
+
+[????]() <br>
+[????]() <br>
+
+**Autoscaling Workloads**
+
+[Doc Geral](https://kubernetes.io/docs/concepts/workloads/autoscaling/) <br>
+
+[????]() <br>
+[????]() <br>
