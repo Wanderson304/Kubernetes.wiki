@@ -10,7 +10,7 @@
 **Scaling Cloud Native Applications with KEDA** <br>
 [Saina mais](https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/) <br>
 
-01 - [Siga para o curso] <br>
+01 - [Siga para o curso]() <br>
 
 **KCNA - Kubernetes and Cloud Native Associate** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) <br>
