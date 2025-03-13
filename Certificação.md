@@ -3,12 +3,12 @@
 [Guia para Certificação Kubernetes em 2025: Caminho, Exames e Custo](https://spacelift.io/blog/kubernetes-certification) <br>
 [Certificações em Kubernetes: iniciativas gratuitas, exames pagos | DevOps Experience - Janeiro-2025](https://renatogroffe.medium.com/certifica%C3%A7%C3%B5es-em-kubernetes-iniciativas-gratuitas-exames-pagos-devops-experience-janeiro-2025-7976b5e87421) <br>
 
-**Introduction to Kubernetes (LFS158)**<br>
+**Introduction to Kubernetes (LFS158)** - ... <br>
 [Saiba mais](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
 
-01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) - OK <br>
+01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/)<br>
 
-**Scaling Cloud Native Applications with KEDA (LFEL1014)** <br>
+**Scaling Cloud Native Applications with KEDA (LFEL1014)** - OK <br>
 [Saina mais](https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/) <br>
 
 01 - [Siga para o curso]() <br>
