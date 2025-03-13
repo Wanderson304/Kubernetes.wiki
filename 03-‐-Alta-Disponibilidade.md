@@ -3,6 +3,7 @@
 [Como criar um cluster K3S com alta disponibilidade](https://www.youtube.com/watch?v=t6ZqBJNeDQ8) <br>
 [Como criar um cluster Kubernetes com alta disponibilidade](https://www.youtube.com/watch?v=6KzhY8a_d4k) <br>
 [CRIANDO UM CLUSTER DOCKER EM ALTA DISPONIBILIDADE](https://www.youtube.com/watch?v=KcchpghyrMQ&t=22s) <br>
+[KEDA: Escalando pods do Kuberentes baseado no AWS SQS | Jornada CNCF](https://www.youtube.com/watch?v=d-M0AwisVd8) <br>
 
 **HPA - Horizontal Pod Autoscaling**
 
