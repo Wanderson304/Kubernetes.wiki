@@ -1,4 +1,4 @@
-**Documentação - minikube**
+**Minikube**
 
 [Doc minikube](https://minikube.sigs.k8s.io/docs/) <br>
 [Doc Instalar e configurar o kubectl no Linux](https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/) <br>
