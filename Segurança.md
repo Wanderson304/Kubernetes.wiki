@@ -16,3 +16,13 @@ Associado a [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br
 [Enforce Kubernetes Security with Kyverno](https://www.youtube.com/watch?v=5ihkMblumD0&t=1654s) <br>
 
 Siga para o [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br>
+
+**KubeArmor**
+
+[Site](https://kubearmor.io/) 
+[Doc Geral](https://docs.kubearmor.io/kubearmor) <br>
+
+[How to Install KubeArmor? | Oct 2021](https://www.youtube.com/watch?v=2OK3e87b5jA&list=PLQjomRVn7MXC4obhiz1wuKLrGGip07HiM) <br>
+[Kubernetes - An Enterprise Guide (KubeArmor)](https://www.youtube.com/watch?v=2doy2lnzprU) <br>
+[Cloud Native Live: Securing the secrets manager with KubeArmor](https://www.youtube.com/watch?v=qLK2Kd4L1Jg) <br>
+[Cloud Native Live: What's latest in KubeArmor v1.5](https://www.youtube.com/watch?v=OUNEu3h2V3c) <br>
