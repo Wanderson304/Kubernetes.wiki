@@ -1,7 +1,7 @@
 **Kubespray**
 
 [Site](https://kubespray.io/#/) <br>
-[Doc Geral(https://kubespray.io/#/) <br>
+[Doc Geral](https://kubespray.io/#/) <br>
 
 [Kubernetes Tutorials | Deploying Kubernetes Cluster with Kubespray | Cloudlearnhub](https://www.youtube.com/watch?v=wNXAxxf-mCU) <br>
 [Kubespray Kubernetes Dashboard](https://www.youtube.com/watch?v=omJ4Vzudvog) <br>
