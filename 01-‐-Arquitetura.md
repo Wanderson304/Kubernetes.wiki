@@ -18,7 +18,5 @@ Fonte [Linux Fundation](https://trainingportal.linuxfoundation.org/learn/course/
 
 **Modelos de arquiteturas**
 
-[]() <br>
-[]() <br>
-[]() <br>
-
+[????]() <br>
+[????]() <br>
