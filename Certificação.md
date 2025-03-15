@@ -21,7 +21,12 @@
 01 - [Simulado 01](https://www.udemy.com/course/pe-k8s-kcna/?couponCode=ST1MT31025G3) <br>
 02 - [Simulado 02](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-exam-prep2024/?srsltid=AfmBOopoUU8FIbpli8EczQtKzTix_ndy3MhjBShzV6hBodo1RfGSM_L2&couponCode=ST1MT31025G3) <br>
 
-**004 - CKA - Kubernetes Administrator** <br>
+**004 - DCA - Docker Certified Associate** <br>
+[Saiba mais](https://github.com/Wanderson304/DevOps-Docker/wiki/Certifica%C3%A7%C3%A3o) <br> 
+
+01 - [Siga para trilha de certificação](https://github.com/Wanderson304/DevOps-Docker/wiki/Certifica%C3%A7%C3%A3o) <br>
+
+**005 - CKA - Kubernetes Administrator** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) <br>
 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
@@ -31,7 +36,7 @@
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
 
-**005 - CKAD - Kubernetes Application Developer**  <br>
+**006 - CKAD - Kubernetes Application Developer**  <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) <br>
 
 01 - [CKAD - Desenvolvedor de Aplicações Kubernetes - I](https://www.linuxtips.io/course/certificacao-ckad-do-kubernetes) <br>
@@ -40,14 +45,14 @@
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
 
-**006 - KCSA - Kubernetes and Cloud Native Security Associate** <br>
+**007 - KCSA - Kubernetes and Cloud Native Security Associate** <br>
 [Saiba Mais]() <br>
 
 01 - [Kubernetes and Cloud Native Security Associate - KCSA | 2025](https://www.udemy.com/course/kubernetes-and-cloud-native-security-associate-kcsa/?srsltid=AfmBOoovChPB1gEFnKsHQJ188X8WrxWMpzTVBv2IhGzaFaapIFYxVAdZ&couponCode=ST1MT31025G3) <br>
 02 - [Kubernetes and Cloud Native Security Associate - KCSA](https://www.udemy.com/course/kcsa-kubernetes-and-cloud-native-security-associate/?srsltid=AfmBOoqauQ940KEH2-vGprQM_OLnTO3g_boh5lfz48H_Ay_YBdx6fZJA&couponCode=ST1MT31025G3) <br>
 03 - [Kubernetes Cloud Security Associate KCSA with Practice Tests](https://www.udemy.com/course/kubernetes-cloud-security-associate-kcsa-with-practice-tests/?couponCode=ST1MT31025G3) <br>
 
-**007 - CKS - Kubernetes Security Specialist** <br>
+**008 - CKS - Kubernetes Security Specialist** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) <br>
 
 01 - [CKS - Especialista em Segurança de Kubernetes](https://www.linuxtips.io/course/certificacao-cks-do-kubernetes) <br>
