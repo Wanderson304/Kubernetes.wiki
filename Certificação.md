@@ -3,17 +3,17 @@
 [Guia para Certificação Kubernetes em 2025: Caminho, Exames e Custo](https://spacelift.io/blog/kubernetes-certification) <br>
 [Certificações em Kubernetes: iniciativas gratuitas, exames pagos | DevOps Experience - Janeiro-2025](https://renatogroffe.medium.com/certifica%C3%A7%C3%B5es-em-kubernetes-iniciativas-gratuitas-exames-pagos-devops-experience-janeiro-2025-7976b5e87421) <br>
 
-**Introduction to Kubernetes (LFS158)** - ... <br>
+**001 - to Kubernetes (LFS158)** - ... <br>
 [Saiba mais](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
 
 01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/)<br>
 
-**Scaling Cloud Native Applications with KEDA (LFEL1014)** - [[OK]] <br>
+**002 - Scaling Cloud Native Applications with KEDA (LFEL1014)** - [[OK]] <br>
 [Saina mais](https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/) <br>
 
 01 - [Siga para o curso]() <br>
 
-**KCNA - Kubernetes and Cloud Native Associate** <br>
+**003 - KCNA - Kubernetes and Cloud Native Associate** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) <br>
 
 01 - [Kubernetes and Cloud Native Associate (KCNA) + Practice Exam](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-practice-exams/?couponCode=ST1MT31025G3) <br>
@@ -21,7 +21,7 @@
 01 - [Simulado 01](https://www.udemy.com/course/pe-k8s-kcna/?couponCode=ST1MT31025G3) <br>
 02 - [Simulado 02](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-exam-prep2024/?srsltid=AfmBOopoUU8FIbpli8EczQtKzTix_ndy3MhjBShzV6hBodo1RfGSM_L2&couponCode=ST1MT31025G3) <br>
 
-**CKA - Kubernetes Administrator** <br>
+**004 - CKA - Kubernetes Administrator** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) <br>
 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
@@ -31,7 +31,7 @@
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
 
-**CKAD - Kubernetes Application Developer**  <br>
+**005 - CKAD - Kubernetes Application Developer**  <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) <br>
 
 01 - [CKAD - Desenvolvedor de Aplicações Kubernetes - I](https://www.linuxtips.io/course/certificacao-ckad-do-kubernetes) <br>
@@ -40,14 +40,14 @@
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
 
-**KCSA - Kubernetes and Cloud Native Security Associate** <br>
+**006 - KCSA - Kubernetes and Cloud Native Security Associate** <br>
 [Saiba Mais]() <br>
 
 01 - [Kubernetes and Cloud Native Security Associate - KCSA | 2025](https://www.udemy.com/course/kubernetes-and-cloud-native-security-associate-kcsa/?srsltid=AfmBOoovChPB1gEFnKsHQJ188X8WrxWMpzTVBv2IhGzaFaapIFYxVAdZ&couponCode=ST1MT31025G3) <br>
 02 - [Kubernetes and Cloud Native Security Associate - KCSA](https://www.udemy.com/course/kcsa-kubernetes-and-cloud-native-security-associate/?srsltid=AfmBOoqauQ940KEH2-vGprQM_OLnTO3g_boh5lfz48H_Ay_YBdx6fZJA&couponCode=ST1MT31025G3) <br>
 03 - [Kubernetes Cloud Security Associate KCSA with Practice Tests](https://www.udemy.com/course/kubernetes-cloud-security-associate-kcsa-with-practice-tests/?couponCode=ST1MT31025G3) <br>
 
-**CKS - Kubernetes Security Specialist** <br>
+**007 - CKS - Kubernetes Security Specialist** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) <br>
 
 01 - [CKS - Especialista em Segurança de Kubernetes](https://www.linuxtips.io/course/certificacao-cks-do-kubernetes) <br>
