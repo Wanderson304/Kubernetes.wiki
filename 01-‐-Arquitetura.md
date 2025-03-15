@@ -14,7 +14,7 @@
 Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br>
 
 ![image](https://github.com/user-attachments/assets/a4e89130-7cfe-4f86-ade1-7a37e8efb599) <br>
-Fonte [Linux Fundation](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-architecture-1/kubernetes-architecture?page=1 <br>
+Fonte [Linux Fundation](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-architecture-1/kubernetes-architecture?page=1) <br>
 
 **Modelos de arquiteturas**
 
