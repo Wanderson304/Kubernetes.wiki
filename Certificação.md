@@ -27,7 +27,10 @@
 
 01 - [Kubernetes and Cloud Native Security Associate - KCSA | 2025](https://www.udemy.com/course/kubernetes-and-cloud-native-security-associate-kcsa/?srsltid=AfmBOoovChPB1gEFnKsHQJ188X8WrxWMpzTVBv2IhGzaFaapIFYxVAdZ&couponCode=ST1MT31025G3) <br>
 02 - [Kubernetes and Cloud Native Security Associate - KCSA](https://www.udemy.com/course/kcsa-kubernetes-and-cloud-native-security-associate/?srsltid=AfmBOoqauQ940KEH2-vGprQM_OLnTO3g_boh5lfz48H_Ay_YBdx6fZJA&couponCode=ST1MT31025G3) <br>
-03 - [Kubernetes Cloud Security Associate KCSA with Practice Tests](https://www.udemy.com/course/kubernetes-cloud-security-associate-kcsa-with-practice-tests/?couponCode=ST1MT31025G3) <br>
+
+
+01 - [Simulado 1](https://www.udemy.com/course/kubernetes-cloud-security-associate-kcsa-with-practice-tests/?couponCode=ST1MT31025G3) <br>
+02 - [Simulao 2](https://www.udemy.com/course/kcsa-kubernetes-cloud-native-security-associate-exam-prep/?referralCode=80F49D545F7AB02C6AEF&gad_source=1&gclid=Cj0KCQjw7dm-BhCoARIsALFk4v_5IYCx5-mQg4dOQiJs8rZh9-EwxjfT--6QbAmm_xUuXnRSxQGc4Y8aAvP5EALw_wcB&couponCode=2021PM25) <br>
 
 
 **005 - DCA - Docker Certified Associate** <br>
