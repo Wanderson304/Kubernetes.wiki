@@ -23,6 +23,7 @@
 
 01 - [Simulado 01](https://www.udemy.com/course/pe-k8s-kcna/?couponCode=ST1MT31025G3) <br>
 02 - [Simulado 02](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-exam-prep2024/?srsltid=AfmBOopoUU8FIbpli8EczQtKzTix_ndy3MhjBShzV6hBodo1RfGSM_L2&couponCode=ST1MT31025G3) <br>
+03 - [Certificação KCNA - Kubernetes and Cloud Native Associate](https://portal.tftecprime.com.br/m/c/certificacao-kubernetes-and-cloud-native-associate) <br>
 
 **004 - KCSA - Kubernetes and Cloud Native Security Associate** <br>
 [Saiba Mais]() <br>
