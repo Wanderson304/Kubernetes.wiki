@@ -21,12 +21,13 @@
 02 - [CNCF Kubernetes and Cloud Native Associate Certification Course (KCNA) - Pass the Exam!](https://www.youtube.com/watch?v=AplluksKvzI) <br>
 03 - Leia o livreo Cloud Native Devops with Kubernetes | estar na pasta de livros de Kuberntes <br>
 04 - [Certificação KCNA - Kubernetes and Cloud Native Associate - TFTEC](https://portal.tftecprime.com.br/m/c/certificacao-kubernetes-and-cloud-native-associate) <br>
+05 - [Kubernetes and Cloud Native Associate (KCNA) - Treinamento Oficial](https://www.youtube.com/watch?v=T5b2XgFZXxA) <br>
 
 01 - [Simulado 01](https://www.udemy.com/course/pe-k8s-kcna/?couponCode=ST1MT31025G3) <br>
 02 - [Simulado 02](https://www.udemy.com/course/kubernetes-and-cloud-native-associate-kcna-exam-prep2024/?srsltid=AfmBOopoUU8FIbpli8EczQtKzTix_ndy3MhjBShzV6hBodo1RfGSM_L2&couponCode=ST1MT31025G3) <br>
 
 **004 - KCSA - Kubernetes and Cloud Native Security Associate** <br>
-[Saiba Mais]() <br>
+[Saiba Mais](https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/) <br>
 
 01 - [Kubernetes and Cloud Native Security Associate - KCSA | 2025](https://www.udemy.com/course/kubernetes-and-cloud-native-security-associate-kcsa/?srsltid=AfmBOoovChPB1gEFnKsHQJ188X8WrxWMpzTVBv2IhGzaFaapIFYxVAdZ&couponCode=ST1MT31025G3) <br>
 02 - [Kubernetes and Cloud Native Security Associate - KCSA](https://www.udemy.com/course/kcsa-kubernetes-and-cloud-native-security-associate/?srsltid=AfmBOoqauQ940KEH2-vGprQM_OLnTO3g_boh5lfz48H_Ay_YBdx6fZJA&couponCode=ST1MT31025G3) <br>
