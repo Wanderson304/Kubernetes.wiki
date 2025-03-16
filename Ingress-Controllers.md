@@ -2,12 +2,14 @@
 
 [Doc Geral](https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/) <br>
 
+Associado a [SSL](https://github.com/Wanderson304/Kubernetes/wiki/SSL) <br>
+
+[Kubernetes - Configurando NGINX Ingress Controller (Bare Metal)](https://www.youtube.com/watch?v=AGSGcUzkqrE) <br>
+[CONFIGURANDO O NGINX INGRESS CONTROLLER NO KUBERNETES | AKS](https://www.youtube.com/watch?v=us0roqn48EA) <br>
+
 [O que você precisa saber sobre Ingress Controller](https://www.youtube.com/watch?v=IRGO9ODanrM) <br>
+[Kubernetes: Comunicação utilizando Services e Ingress Controller](https://www.youtube.com/watch?v=_MsdFRI12jY) <br>
 [Como trabalhar corretamente com Ingress Controller](https://www.youtube.com/watch?v=EPGly3OoqCI&t=10s) <br>
 [Como trabalhar com Ingress Controller e Cert-Manager](https://www.youtube.com/watch?v=xWOEdO4tyHQ) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+
 
