@@ -27,5 +27,6 @@ Associado a [Ingress Controllers](https://github.com/Wanderson304/Kubernetes/wik
 **Outros**
 
 [Kubernetes Network Policy – Guide with Examples](https://spacelift.io/blog/kubernetes-network-policy) <br>
+[Liberar acesso externo em um POD](https://www.youtube.com/watch?v=xXUhepb5Ccc&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=6) - [[TOP]] - [[Em 26:00]]<br>
 
 
