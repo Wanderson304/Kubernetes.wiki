@@ -23,4 +23,4 @@
 
 Fazer o deploy de um pode com configuração para 10 replicas <br>
 Serão lançadas 10 replicas <br>
-- kubeclt sclae deploymente seu_file --replicas=10
+- kubeclt sclae deploymente seu_file.yml --replicas=10
