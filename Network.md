@@ -6,8 +6,6 @@
 
 Associado a [Networkpolicy](https://github.com/Wanderson304/DevOps-Geral/wiki/Networkpolicy) <br>
 
-[Kubernetes Network Policy – Guide with Examples](https://spacelift.io/blog/kubernetes-network-policy) <br>
-
 **Acesso externo/port-forward/binding**
 
 [How does kubectl port-forward create a connection?](https://stackoverflow.com/questions/51468491/how-does-kubectl-port-forward-create-a-connection) - [[TOP]] <br>
@@ -20,5 +18,9 @@ Associado a [Networkpolicy](https://github.com/Wanderson304/DevOps-Geral/wiki/Ne
 
 [????]() <br>
 [????]() <br>
+
+**Outros**
+
+[Kubernetes Network Policy – Guide with Examples](https://spacelift.io/blog/kubernetes-network-policy) <br>
 
 
