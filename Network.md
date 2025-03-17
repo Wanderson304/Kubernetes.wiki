@@ -4,6 +4,8 @@
 [Doc Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) <br>
 [Doc portas e protocolos](https://kubernetes.io/docs/reference/networking/ports-and-protocols/) <br>
 
+Associado a [Networkpolicy](https://github.com/Wanderson304/DevOps-Geral/wiki/Networkpolicy) <br>
+
 [Kubernetes Network Policy – Guide with Examples](https://spacelift.io/blog/kubernetes-network-policy) <br>
 
 **Acesso externo/port-forward/binding**
