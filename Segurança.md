@@ -4,6 +4,7 @@
 [Doc Security](https://kubernetes.io/pt-br/docs/concepts/security/) <br>
 
 Associado a [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br>
+Associado a [Cilium](https://github.com/Wanderson304/DevOps-Geral/wiki/Cilium) <br>
 
 [Segurança em Cluster Kubernetes](https://www.youtube.com/watch?v=KqZNU8ykGZo) <br>
 [Segurança em Clusters Kubernetes com Calico - Walter Neto](https://www.youtube.com/watch?v=qrg_3XEtkrY) <br>
