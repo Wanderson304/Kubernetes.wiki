@@ -5,6 +5,8 @@
 
 Associado a [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br>
 Associado a [Cilium](https://github.com/Wanderson304/DevOps-Geral/wiki/Cilium) <br>
+Associado a [Tetragon](https://github.com/Wanderson304/DevOps-Geral/wiki/Tetragon) <br>
+Associado a [Networkpolicy](https://github.com/Wanderson304/DevOps-Geral/wiki/Networkpolicy) <br>
 
 [Segurança em Cluster Kubernetes](https://www.youtube.com/watch?v=KqZNU8ykGZo) <br>
 [Segurança em Clusters Kubernetes com Calico - Walter Neto](https://www.youtube.com/watch?v=qrg_3XEtkrY) <br>
