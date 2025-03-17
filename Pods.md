@@ -2,6 +2,7 @@
 
 [Doc Pods](https://kubernetes.io/docs/concepts/workloads/pods/) <br>
 [Doc Visualizando Pods e Nós](https://kubernetes.io/docs/tutorials/kubernetes-basics/explore/explore-intro/) <br>
+[Gerenciamento de recursos em Pods e contêineres](https://kubernetes.io/pt-br/docs/concepts/configuration/manage-resources-containers/) <br>
 
 [Pod Lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) <br>
 [Resource Management for Pods and Containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) <br>
