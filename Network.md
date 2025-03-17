@@ -15,7 +15,7 @@ Associado a [Networkpolicy](https://github.com/Wanderson304/DevOps-Geral/wiki/Ne
 [Como usar Forward Ports In Kubernetes II](https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/) - Acessar app de fora do Host local <br>
 [kubectl port-forward deve permitir vinculação/escuta de outras interfaces](https://github.com/kubernetes/kubernetes/issues/36152) <br>
 
-**CNI**
+**CNI** <br>
 [Doc Geral](https://kubernetes.io/pt-br/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/) <br>
 
 [????]() <br>
