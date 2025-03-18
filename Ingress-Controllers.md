@@ -8,7 +8,7 @@ Associado a [Network](https://github.com/Wanderson304/Kubernetes/wiki/Network) <
 [Kubernetes - Configurando NGINX Ingress Controller (Bare Metal)](https://www.youtube.com/watch?v=AGSGcUzkqrE) <br>
 [CONFIGURANDO O NGINX INGRESS CONTROLLER NO KUBERNETES | AKS](https://www.youtube.com/watch?v=us0roqn48EA) <br>
 
-[Kubernetes - Configurando NGINX Ingress Controller (Bare Metal)](https://www.youtube.com/watch?v=AGSGcUzkqrE&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=3) - [[BASE]] <br>
+[Kubernetes - Configurando NGINX Ingress Controller (Bare Metal) - configurar URL](https://www.youtube.com/watch?v=AGSGcUzkqrE&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=3) - [[BASE]] <br>
 [O que você precisa saber sobre Ingress Controller](https://www.youtube.com/watch?v=IRGO9ODanrM) <br>
 [Kubernetes: Comunicação utilizando Services e Ingress Controller](https://www.youtube.com/watch?v=_MsdFRI12jY) <br>
 [Como trabalhar corretamente com Ingress Controller](https://www.youtube.com/watch?v=EPGly3OoqCI&t=10s) <br>
