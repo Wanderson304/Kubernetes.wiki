@@ -17,6 +17,8 @@ Associado a [Networkpolicy](https://github.com/Wanderson304/DevOps-Geral/wiki/Ne
 [Trivy: Segurança do código ao Kubernetes](https://www.youtube.com/watch?v=4JexIwjS2eg) <br> 
 [Segurança em Kubernetes: Riscos e soluções para um ter cluster seguro - Zilmar de Souza Junior](https://www.youtube.com/watch?v=AzCkKHV_ROE) <br>
 [Enforce Kubernetes Security with Kyverno](https://www.youtube.com/watch?v=5ihkMblumD0&t=1654s) <br>
+[Segurança em Cluster Kubernetes - CKS](https://4linux.com.br/cursos/assinatura/containers/) -
+ [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
 
 Siga para o [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br>
 
