@@ -4,8 +4,8 @@
 
 Associado a [Network](https://github.com/Wanderson304/Kubernetes/wiki/Network) <br>
 
-[????]() <br>
-[????]() <br>
+[Services no Kubernetes: Entendendo o Pilar da Comunicação em Clusters](https://nerdexpert.com.br/services-no-kubernetes-entendendo-o-pilar-da-comunicacao-em-clusters/#google_vignette) <br>
+[Usando um serviço para expor seu aplicativo](https://kubernetes.io/docs/tutorials/kubernetes-basics/expose/expose-intro/) <br>
 
 **Comandos**
 
