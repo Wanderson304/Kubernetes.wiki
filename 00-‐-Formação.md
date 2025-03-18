@@ -36,6 +36,8 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 3 - [LIVE - SUPER AULÃO DESCOMPLICANDO O KUBERNETES](https://www.youtube.com/watch?v=zz1p3gjyHgc) <br>
 4 - [KUBERNETES 2021 - De NOVATO a PRO! (CURSO COMPLETO)](https://www.youtube.com/watch?v=DCoBcpOA7W4)<br>
 5 - [Kubernetes: Colocando dois microservices em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs)<br>
+6 - [Kubernetes: Orquestração de Ambientes Escaláveis – CKA](https://loja4linux.com.br/containers/kubernetes-orquestracao-de-ambientes-escalaveis-cka/) 
+ [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
 
 Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
