@@ -1,9 +1,13 @@
 **Armazenamento / Volumes**
 
+Associado a [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <br>
+
 [Doc Volumes](https://kubernetes.io/docs/concepts/storage/volumes/) <br>
 [Volumes Distribuídos no Kubernetes](https://www.youtube.com/watch?v=nFZ4uT2UWmw) <br>
 [Doc Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) <br>
 
+[????]() <br>
+[????]() <br>
 
 **Gerenciador Rancher Longhorn**
 
