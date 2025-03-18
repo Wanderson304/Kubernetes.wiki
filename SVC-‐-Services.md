@@ -15,6 +15,9 @@ Exibir detalhes de um serviço
 Formatar a saida de uma consulta para um tabela
 - kubectl get po,svc,ep --show-labels
 
+Exibir todos os serviços rodando (Kubernetes Minikube)
+- minikube svc --all ou - minikube service --all
+
 ============================================================ <br>
 
 ![image](https://github.com/user-attachments/assets/0a07ccf2-7a71-4826-a8b2-06571829d764)
