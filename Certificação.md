@@ -45,6 +45,7 @@
 **006 - CKA - Kubernetes Administrator** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) <br>
 
+00 - [Certified Kubernetes Administrator](https://www.youtube.com/watch?v=6_gMoe7Ik8k&list=PLl4APkPHzsUUOkOv3i62UidrLmSB8DcGC) - Maratonar<br> 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
 02 - [Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
 03 - [CKA - Administrador de Kubernetes](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/) <br>
