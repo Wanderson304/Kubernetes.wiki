@@ -17,6 +17,9 @@ Editar um pode
 Exibir detalhes de um pod
 - kubectl describe nome_do_pod
 
+Exibir pod, serviços e endpoints no formato de tabela 
+-  kubectl get po,svc,ep --show-labels
+
 
 
 
