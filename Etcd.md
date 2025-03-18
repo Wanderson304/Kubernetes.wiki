@@ -14,3 +14,4 @@
 [CKA Hands-On Lab-11: ETCD Backup & Restore in Kubernetes Cluster | Most Important CKA Exam Question](https://www.youtube.com/watch?v=DU4dVO0hBbw) - [[TOP]]<br>
 [ETCD and Persistent Volume Disaster Recover](https://www.youtube.com/watch?v=uut5TJq7SlY) <br>
 [LA BASE DE DATOS DE KUBERNETES: ETCD](https://www.youtube.com/watch?v=loALP4AddWs) <br>
+[Day 35/40 - Kubernetes ETCD Backup And Restore Explained](https://www.youtube.com/watch?v=R2wuFCYgnm4) <br>
