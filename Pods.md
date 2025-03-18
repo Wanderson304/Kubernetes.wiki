@@ -8,4 +8,15 @@
 [Resource Management for Pods and Containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) <br>
 [Primeiros passos com Kubernetes na prática! Pods, Deployments e Services](https://www.youtube.com/watch?v=xXUhepb5Ccc&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=6) - [[TOP]] <br>
 
+**Comandos**
+
+
+Editar um pode
+- kubectl edit svc nome_do_pod
+
+Exibir detalhes de um pod
+- kubectl describe nome_do_pod
+
+
+
 
