@@ -5,7 +5,7 @@
 [Doc Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) <br>
 
 
-**Gerenciador Rancher**
+**Gerenciador Rancher Longhorn**
 
 [Doc Site](https://longhorn.io/) <br>
 [Doc Doc](https://longhorn.io/docs/1.8.1/) <br>
