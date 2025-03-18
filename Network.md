@@ -29,4 +29,12 @@ Associado a [Ingress Controllers](https://github.com/Wanderson304/Kubernetes/wik
 [Kubernetes Network Policy – Guide with Examples](https://spacelift.io/blog/kubernetes-network-policy) <br>
 [Liberar acesso externo em um POD](https://www.youtube.com/watch?v=xXUhepb5Ccc&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=6) - [[TOP]] - [[Em 26:00]]<br>
 
+**kube-proxy**
+
+[Doc Geral](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/) <br>
+
+[Kube Proxy and Kubelet | Node Agents in Kubernetes](https://www.youtube.com/watch?v=qzjpPUAvGHc) <br>
+[Understanding kube-proxy in kubernetes | kubernetes network | How Services Communicate in Kubernetes](https://www.youtube.com/watch?v=y58U33yOIhY) <br>
+
+
 
