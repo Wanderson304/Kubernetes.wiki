@@ -5,6 +5,7 @@ Associado a [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher)
 [Doc Volumes](https://kubernetes.io/docs/concepts/storage/volumes/) <br>
 [Volumes Distribuídos no Kubernetes](https://www.youtube.com/watch?v=nFZ4uT2UWmw) <br>
 [Doc Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) <br>
+[Doc curso oficial](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-volume-management-1/kubernetes-volume-management?page=1) <br>
 
 [????]() <br>
 [????]() <br>
