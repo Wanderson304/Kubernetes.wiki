@@ -5,7 +5,7 @@
 [Kubernetes - Deixando o Pod mais robusto com Liveness, Readiness e Startup Probes](https://www.youtube.com/watch?v=WzQbGuVNr7c&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=4) <br>
 
 
-**Liveness**
+**Readinesse Liveness**
 
 [Doc Geral](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/#define-a-liveness-command) <br>
 
