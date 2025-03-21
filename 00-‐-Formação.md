@@ -26,7 +26,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.6 - [Kubernetes com Kind: O guia definitivo](https://www.youtube.com/watch?v=Fq-F63QfIVw) - [[Ambiente Docker Local]] - OK<br>
 1.7 - [Domine a Criação de Clusters Kubernetes: 3 Métodos Explicados Passo a Passo](https://www.youtube.com/watch?v=NMkejPu9xrc) - OK <br>
 1.8 - [Intensivo Kubernetes: Do zero ao Deploy na AWS](https://www.youtube.com/watch?v=cDFcrusO3ak) - OK <br>
-1.9 - [Kubernetes - Série rápida](https://www.youtube.com/watch?v=Jytx3f6sgHw&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi) - [[Base]] - Aula 04 - ... <br>
+1.9 - [Kubernetes - Série rápida](https://www.youtube.com/watch?v=Jytx3f6sgHw&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi) - [[Base]] - Aula 05 - ... <br>
 
 Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br> 
 
