@@ -36,3 +36,4 @@ Siga para o [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br
 **Outros**
 
 [O que é Segurança de Contêineres? 10 Melhores Práticas e Soluções](https://spacelift.io/blog/container-security) <br>
+[Certified Container Security Expert](https://www.practical-devsecops.com/certified-container-security-expert/) - Curso de segurança avançada em Containers<br>
