@@ -32,3 +32,7 @@ Siga para o [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br
 [Kubernetes - An Enterprise Guide (KubeArmor)](https://www.youtube.com/watch?v=2doy2lnzprU) <br>
 [Cloud Native Live: Securing the secrets manager with KubeArmor](https://www.youtube.com/watch?v=qLK2Kd4L1Jg) <br>
 [Cloud Native Live: What's latest in KubeArmor v1.5](https://www.youtube.com/watch?v=OUNEu3h2V3c) <br>
+
+**Outros**
+
+[O que é Segurança de Contêineres? 10 Melhores Práticas e Soluções](https://www.youtube.com/watch?v=AoXa_AQ-1W0&list=RDAoXa_AQ-1W0&start_radio=1) <br>
