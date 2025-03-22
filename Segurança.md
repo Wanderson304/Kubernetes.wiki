@@ -3,6 +3,7 @@
 [Doc Visão Geral da Segurança Cloud Native](https://kubernetes.io/pt-br/docs/concepts/security/overview/) <br>
 [Doc Security](https://kubernetes.io/pt-br/docs/concepts/security/) <br>
 
+Associado a [ConfigMaps](https://github.com/Wanderson304/Kubernetes/wiki/Configura%C3%A7%C3%B5es) <br>
 Associado a [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br>
 Associado a [Cilium](https://github.com/Wanderson304/DevOps-Geral/wiki/Cilium) <br>
 Associado a [Tetragon](https://github.com/Wanderson304/DevOps-Geral/wiki/Tetragon) <br>
