@@ -21,3 +21,10 @@ Associado a [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher)
 [Storage and Backup in Kubernetes! // Longhorn Tutorial](https://www.youtube.com/watch?v=-ImtLXcEna8&t=169s) <br>
 [How to install Longhorn on a Kubernetes cluster?](https://www.youtube.com/watch?v=rw4Hc7UD22o) <br>
 [Entendendo storage para KUBERNETES com Longhorn](https://www.youtube.com/watch?v=e4Ei8FKHJ4M) <br>
+
+**CSI**
+
+[Doc CSI](https://github.com/container-storage-interface/spec/tree/master) <br>
+
+[????]() <br>
+[????]() <br>
