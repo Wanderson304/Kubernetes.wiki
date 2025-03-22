@@ -64,7 +64,7 @@ Siga para certificação - [CKA - Kubernetes Administrator](https://github.com/W
 
 Siga para certificação - [CKAD - Kubernetes Application Developer](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
-Siga para [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <br>
+Siga para [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 **Comandos do dia a dia**
 
