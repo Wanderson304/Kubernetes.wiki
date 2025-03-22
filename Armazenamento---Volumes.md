@@ -24,7 +24,7 @@ Associado a [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher)
 
 **CSI**
 
-[Doc CSI](https://github.com/container-storage-interface/spec/tree/master) <br>
+[Doc Spec](https://github.com/container-storage-interface/spec/tree/master) <br>
 
 [????]() <br>
 [????]() <br>
