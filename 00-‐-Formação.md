@@ -42,6 +42,7 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 5 - [Kubernetes: Colocando dois microservices em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs)<br>
 6 - [Kubernetes: Orquestração de Ambientes Escaláveis – CKA](https://loja4linux.com.br/containers/kubernetes-orquestracao-de-ambientes-escalaveis-cka/) -
  [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
+7 - [Curso Kubernetes Administrator](https://linuxforce.com.br/cursos-de-devops/curso-kubernetes-administrator/) <br> 
 
 Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
