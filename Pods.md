@@ -21,10 +21,13 @@ Exibir detalhes de um pod
 Exibir pod, serviços e endpoints no formato de tabela 
 -  kubectl get po,svc,ep --show-labels
 
-Localizar um pode usando um Label/Etiqueta
+Localizar um pode usando um Label/Etiqueta <br>
 [[Podemos usar mais de um label na consulta
 - kubectl get pods -L label, label
 
+Exibir URL dos serviços (Se aplica a Minikube) <br>
+[[Quando criamos expose, é gerado uma url de acesso]] 
+- minikube service list
 
 
 
