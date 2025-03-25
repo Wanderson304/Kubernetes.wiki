@@ -33,6 +33,14 @@ Siga para o [Trivy](https://github.com/Wanderson304/DevOps-Geral/wiki/Trivy) <br
 [Cloud Native Live: Securing the secrets manager with KubeArmor](https://www.youtube.com/watch?v=qLK2Kd4L1Jg) <br>
 [Cloud Native Live: What's latest in KubeArmor v1.5](https://www.youtube.com/watch?v=OUNEu3h2V3c) <br>
 
+**Secrets**
+
+[Doc Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) <br>
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
 **Outros**
 
 [O que é Segurança de Contêineres? 10 Melhores Práticas e Soluções](https://spacelift.io/blog/container-security) <br>
