@@ -48,7 +48,7 @@
 00 - [Certified Kubernetes Administrator](https://www.youtube.com/watch?v=6_gMoe7Ik8k&list=PLl4APkPHzsUUOkOv3i62UidrLmSB8DcGC) - Maratonar<br> 
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
 02 - [Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
-03 - [CKA - Administrador de Kubernetes](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/) <br>
+03 - [Certified Kubernetes Administrator (CKA) with Practice Tests](https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/?srsltid=AfmBOoouOFdolwRyfNVMNcsLo0QfKwVqqAH1Si9rB8L8r-R7j1cances&couponCode=ST22MT240325G3) <br>
 
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
