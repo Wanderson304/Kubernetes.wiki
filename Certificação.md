@@ -4,7 +4,7 @@
 [Certificações em Kubernetes: iniciativas gratuitas, exames pagos | DevOps Experience - Janeiro-2025](https://renatogroffe.medium.com/certifica%C3%A7%C3%B5es-em-kubernetes-iniciativas-gratuitas-exames-pagos-devops-experience-janeiro-2025-7976b5e87421) <br>
 [Guide to Kubernetes Certification in 2025: Path, Exams & Cost](https://spacelift.io/blog/kubernetes-certification) <br>
 
-**001 - Introduction to Kubernetes (LFS158)** - **OK** <br>
+**001 - Introduction to Kubernetes (LFS158)** - [[OK]] <br>
 [Saiba mais](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) <br>
 
 01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/)<br>
