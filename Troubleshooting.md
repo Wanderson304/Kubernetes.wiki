@@ -7,5 +7,5 @@
 
 **Comandos**
 
-Exibir logs de um pod em tempo rela <br>
+Exibir logs de um pod em tempo real <br>
 Kubectl logs -f nome_do_pode <br>
