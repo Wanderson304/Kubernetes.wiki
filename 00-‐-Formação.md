@@ -32,7 +32,6 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.10 - [Desafio Kubernetes e Cloud | Do zero ao deploy na nuvem](https://www.youtube.com/watch?v=vkb4rmsrNMI) <br>
 1.11 -  [Livro Descomplicando o Kubernetes](https://livro.descomplicandokubernetes.com.br/pt/) - Leitura obrigatória <br>
 
-
 Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) - OK <br> 
 
 2.3 - [Introdução ao Kubernetes: Um Guia de Referência Rápida do kubectl](https://www.digitalocean.com/community/cheatsheets/getting-started-with-kubernetes-a-kubectl-cheat-sheet-pt) <br>
@@ -46,6 +45,7 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 7.2 - [Kubernetes: Orquestração de Ambientes Escaláveis – CKA](https://loja4linux.com.br/containers/kubernetes-orquestracao-de-ambientes-escalaveis-cka/) -
  [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
 7.3 - [EKS e GKE: Kubernetes Gerenciado em Cloud](https://4linux.com.br/cursos/treinamento/cluster-kubernetes-gke-eks/) - [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
+7.4 - [Kubernetes e CI/CD 100% Prático : Do Zero ao Profissional](https://hotmart.com/pt-br/marketplace/produtos/kubernetes-e-ci-cd-hands-on/J90983391E) - [[Projeto]] <br>
 
 8 - [Trilha Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
