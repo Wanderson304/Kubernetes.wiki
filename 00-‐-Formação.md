@@ -47,10 +47,9 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 7.3 - [EKS e GKE: Kubernetes Gerenciado em Cloud](https://4linux.com.br/cursos/treinamento/cluster-kubernetes-gke-eks/) - [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
 7.4 - [Kubernetes e CI/CD 100% Prático : Do Zero ao Profissional](https://hotmart.com/pt-br/marketplace/produtos/kubernetes-e-ci-cd-hands-on/J90983391E) - [[Projeto]] <br>
 
-8 - [Trilha Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
-
 Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
+8 - [Trilha Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 8.1 - [Live completas de Kubernetes](https://www.youtube.com/watch?v=JF6SVN-Mwhc&list=PLZfrXScDmaiPO9lShSfMuSDgEV5OdB1x-) <br>
 8.2 - [Kubernetes: Colocando dois microsserviços em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs&t=2s) <br>
 9 - [Orquestração de Containers com Kubernetes](https://www.udemy.com/course/orquestracao-de-containers-com-kubernetes/) <br>
