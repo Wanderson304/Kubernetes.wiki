@@ -49,6 +49,7 @@
 01 - [Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
 02 - [Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
 03 - [Certified Kubernetes Administrator (CKA) with Practice Tests](https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/?srsltid=AfmBOoouOFdolwRyfNVMNcsLo0QfKwVqqAH1Si9rB8L8r-R7j1cances&couponCode=ST22MT240325G3) <br>
+04 - [Curso Preparatório: Certificação CKA - Kubernetes](https://hotmart.com/pt-br/marketplace/produtos/curso-preparatorio-certificacao-cka-kubernetes/A95754619K?sck=HOTMART_PRODUCT_PAGE) <br>
 
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
@@ -58,6 +59,7 @@
 
 01 - [CKAD - Desenvolvedor de Aplicações Kubernetes - I](https://www.linuxtips.io/course/certificacao-ckad-do-kubernetes) <br>
 02 - [CKAD - Desenvolvedor de Aplicações Kubernetes II ](https://www.udemy.com/course/certified-kubernetes-application-developer/?couponCode=2021PM25) <br>
+03 - [Curso preparatório: Certificação CKAD | Kubernetes](https://hotmart.com/pt-br/marketplace/produtos/curso-preparatorio-certificacao-ckad-kubernetes-v1-29/S92132442E) <br>
 
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
