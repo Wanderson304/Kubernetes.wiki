@@ -33,7 +33,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.11 -  [Livro Descomplicando o Kubernetes](https://livro.descomplicandokubernetes.com.br/pt/) - Leitura obrigatória <br>
 
 
-Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br> 
+Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) - [[OK]]<br> 
 
 2.1 - [Kuberntes Matheus Miller](https://web.telegram.org/a/#-1002362436367) - ... <br>
 2.2 - [Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=ST22MT240325G3) <br>
