@@ -10,9 +10,9 @@
 01 - [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) - OK<br>
 
 **002 - Scaling Cloud Native Applications with KEDA (LFEL1014)** - [[OK]] <br>
-[Saina mais](https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/) - OK<br>
+[Saina mais](https://training.linuxfoundation.org/express-learning/scaling-cloud-native-applications-with-keda-lfel1014/) <br>
 
-01 - [Siga para o curso]() <br>
+01 - [Siga para o curso]() - OK<br>
 
 **003 - KCNA - Kubernetes and Cloud Native Associate** <br>
 [Saiba Mais](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) <br>
