@@ -24,3 +24,10 @@
 Fazer o deploy de um pode com configuração para 10 replicas <br>
 Serão lançadas 10 replicas <br>
 - kubeclt sclae deploymente seu_file.yml --replicas=10
+
+**VPA - Vertical Pod Autoscaler**
+
+[Doc geral](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler) <br>
+
+[????]() <br>
+[????]() <br>
