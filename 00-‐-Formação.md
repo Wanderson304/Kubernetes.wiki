@@ -34,6 +34,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 
 
 Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) - OK <br> 
+
 2.3 - [Introdução ao Kubernetes: Um Guia de Referência Rápida do kubectl](https://www.digitalocean.com/community/cheatsheets/getting-started-with-kubernetes-a-kubectl-cheat-sheet-pt) <br>
 2.4 - [Tutorial do Kubernetes para 2024: Aprendendo os fundamentos do gerenciamento eficaz de contêineres](https://www.hostinger.com/tutorials/kubernetes-tutorial?ppc_campaign=google_search_generic_hosting_all&bidkw=defaultkeyword&lo=9100141&gad_source=1&gclid=Cj0KCQjw5cOwBhCiARIsAJ5njuYOraMrD9CcGWRGUiYyCA2XsaINu3qBi9knKm4Suv6bYMw62eloMMsaAkRJEALw_wcB) <br>
 2.5 - [Kubernetes do Zero a Produção](https://www.youtube.com/watch?v=oxWEVQP5_Rg) <br>
