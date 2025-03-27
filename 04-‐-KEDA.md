@@ -7,6 +7,7 @@
 [Como escalar no Kubernetes com KEDA](https://www.youtube.com/watch?v=Q0joFNnlXy4) <br>
 [Kubernetes e KEDA: Escalabilidade orientada a eventos](https://www.youtube.com/watch?v=vNSzfZTVaCo) <br>
 [Learn KEDA (Kubernetes Event-driven Autoscaling)](https://www.udemy.com/course/learn-keda-kubernetes-event-driven-autoscaling/?srsltid=AfmBOoqZbqt58pLz2-qoLw-1F2q1FEJJ-oOEfqGTXk3E-spDvAfO98Rg&couponCode=ST17MT31325G3) <br>
+[KEDA: Escalando pods do Kuberentes baseado no AWS SQS | Jornada CNCF](https://www.youtube.com/watch?v=d-M0AwisVd8) <br>
 
 **Outros**
 
