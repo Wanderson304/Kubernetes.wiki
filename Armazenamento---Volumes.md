@@ -7,7 +7,7 @@ Associado a [Rancher](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher)
 [Doc Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) <br>
 [Doc curso oficial](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-volume-management-1/kubernetes-volume-management?page=1) <br>
 
-[????]() <br>
+[Entendendo Persistência no Kubernetes com PVs e PVCs](https://www.youtube.com/watch?v=RoY6Jy_Hl7Y&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=11) <br>
 [????]() <br>
 
 **Gerenciador Rancher Longhorn**
