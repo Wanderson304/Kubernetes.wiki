@@ -9,9 +9,11 @@
 
 Exibir logs de um pod em tempo real <br>
 - Kubectl logs -f nome_do_pode <br>
+ou
+- Kubectl logs -f nome_do_pode <br>
 
 Exibir eventos do Pod <br>
-- kubectl get events <br>
+- kubectl get events nome_do_pode<br>
 
 Exibir detalhes do pod <br>
 - kubectl describe pod pod-name <br>
