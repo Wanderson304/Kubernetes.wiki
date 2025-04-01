@@ -43,6 +43,7 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 4 - [KUBERNETES 2021 - De NOVATO a PRO! (CURSO COMPLETO)](https://www.youtube.com/watch?v=DCoBcpOA7W4)<br>
 5 - [Kubernetes: Colocando dois microservices em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs)<br>
 6 - [Kuberntes Matheus Miller](https://web.telegram.org/a/#-1002362436367) - ... <br>
+7.0 - [DevOps Ninja: Docker, Kubernetes e Rancher](https://www.udemy.com/course/devops-mao-na-massa-docker-kubernetes-rancher/) - [[Maratonar de Sexta a Domingo]]<br>
 7.1 - [Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=ST22MT240325G3) <br>
 7.2 - [Kubernetes: Orquestração de Ambientes Escaláveis – CKA](https://loja4linux.com.br/containers/kubernetes-orquestracao-de-ambientes-escalaveis-cka/) -
  [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
