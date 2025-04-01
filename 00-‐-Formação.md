@@ -47,6 +47,7 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 7.1 - [Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=ST22MT240325G3) <br>
 7.2 - [Kubernetes: Orquestração de Ambientes Escaláveis – CKA](https://loja4linux.com.br/containers/kubernetes-orquestracao-de-ambientes-escalaveis-cka/) -
  [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
+7.3 - [DevOps Ninja: Multicloud+Multicluster K8S+Rancher+Traefik](https://www.udemy.com/course/multicloud-multicluster-k8s-rancher-traefik-cockroachdb/) <br>
 7.3 - [EKS e GKE: Kubernetes Gerenciado em Cloud](https://4linux.com.br/cursos/treinamento/cluster-kubernetes-gke-eks/) - [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
 7.4 - [Kubernetes e CI/CD 100% Prático : Do Zero ao Profissional](https://hotmart.com/pt-br/marketplace/produtos/kubernetes-e-ci-cd-hands-on/J90983391E) - [[Projeto]] <br>
 
