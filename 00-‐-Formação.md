@@ -50,6 +50,7 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 7.3 - [DevOps Ninja: Multicloud+Multicluster K8S+Rancher+Traefik](https://www.udemy.com/course/multicloud-multicluster-k8s-rancher-traefik-cockroachdb/) <br>
 7.3 - [EKS e GKE: Kubernetes Gerenciado em Cloud](https://4linux.com.br/cursos/treinamento/cluster-kubernetes-gke-eks/) - [[Obs: faça a assitura e ganhe mais 5 cursos]] <br>
 7.4 - [Kubernetes e CI/CD 100% Prático : Do Zero ao Profissional](https://hotmart.com/pt-br/marketplace/produtos/kubernetes-e-ci-cd-hands-on/J90983391E) - [[Projeto]] <br>
+7.5 - [Segurança em cluster Kubernetes – CKS](https://loja4linux.com.br/containers/seguranca-em-cluster-kubernetes-cks/) <br>
 
 Siga para certificação - [KCNA - Kubernetes and Cloud Native Associate](https://github.com/Wanderson304/Kubernetes/wiki/Certifica%C3%A7%C3%A3o) <br>
 
