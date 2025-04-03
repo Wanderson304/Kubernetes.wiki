@@ -50,6 +50,7 @@
 02 - [Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
 03 - [Certified Kubernetes Administrator (CKA) with Practice Tests](https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/?srsltid=AfmBOoouOFdolwRyfNVMNcsLo0QfKwVqqAH1Si9rB8L8r-R7j1cances&couponCode=ST22MT240325G3) <br>
 04 - [Curso Preparatório: Certificação CKA - Kubernetes](https://hotmart.com/pt-br/marketplace/produtos/curso-preparatorio-certificacao-cka-kubernetes/A95754619K?sck=HOTMART_PRODUCT_PAGE) <br>
+05 - [Certified Kubernetes Administrator (CKA) Exam: Practice Test](https://www.udemy.com/course/certified-kubernetes-administrator-cka-exam-practice-test-f/?referralCode=12C0CDE3DDBBA63A7167&fbclid=IwY2xjawJb_NZleHRuA2FlbQIxMQABHb3a9CegEysVVhvMvzT4s8bZxywexFXDKjaVs5gmezK2EckJn1FkxIj5xw_aem_raYx7Wq3z793F2xvkzJzog&couponCode=ST15MT20425G3) <br>
 
 01 - [Simulado 01]() <br>
 02 - [Simulado 02]() <br>
