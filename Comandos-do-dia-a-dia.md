@@ -5,6 +5,7 @@
 [Comandos avançados para analisar pods](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-building-blocks-1/kubernetes-building-blocks?page=14) <br>
 [Comandos úteis e mais usados no Kubernetes](https://medium.com/totvsdevelopers/comandos-uteis-e-mais-usados-no-kubernetes-cc764f1a9450) - [[TOP]] <br>
 [Comandos chaves do Kubernetes](https://www.linkedin.com/posts/urbano-neto_kubernetes-key-commands-map-this-is-not-activity-7312783633587560452-28_g?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]] <br>
+[Kubernetes Cheatsheet](https://www.linkedin.com/posts/ahmedalibutt_kubernetes-cheatsheet-activity-7311258279387578368-P0ld?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]] <br>
 
 **Comandos**
 
