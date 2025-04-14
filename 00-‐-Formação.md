@@ -30,7 +30,7 @@ Associado a [Helm](https://github.com/Wanderson304/DevOps-Geral/wiki/Helm) <br>
 1.8 - [Intensivo Kubernetes: Do zero ao Deploy na AWS](https://www.youtube.com/watch?v=cDFcrusO3ak) - OK <br>
 1.9 - [Kubernetes - Série rápida](https://www.youtube.com/watch?v=Jytx3f6sgHw&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi) - [[Base]] - OK <br>
 1.10 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - OK<br>
-1.10 - [Série Kubernetes for Devs](https://www.youtube.com/watch?v=Co1xmcQS6Bw&list=PLqFwRPueWb5ccEFVx5vOvrKlYT_uQ3aQw) - Aula 02 - ... <br> 
+1.10 - [Série Kubernetes for Devs](https://www.youtube.com/watch?v=Co1xmcQS6Bw&list=PLqFwRPueWb5ccEFVx5vOvrKlYT_uQ3aQw) - Aula 03 - ... <br> 
 1.11 - [Formação Kubernetes Fundamentals - Dio Pro](https://web.dio.me/track/formacao-kubernetes) <br>
 1.12 -  [Livro Descomplicando o Kubernetes](https://livro.descomplicandokubernetes.com.br/pt/) - Leitura obrigatória <br>
 
