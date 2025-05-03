@@ -20,7 +20,7 @@ Exibir todos os serviços rodando (Kubernetes Minikube)
 
 ============================================================ <br>
 
-![image](https://github.com/user-attachments/assets/3966e714-0dc3-42fd-a5a9-f6b818dddac3)
+![image](https://github.com/user-attachments/assets/3966e714-0dc3-42fd-a5a9-f6b818dddac3) <br>
 Fonte [Linkedin/Nell Shah](https://www.linkedin.com/posts/neelcshah_devops-k8s-cloud-activity-7324050510376812544-OVwk?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
 
 ![image](https://github.com/user-attachments/assets/0a07ccf2-7a71-4826-a8b2-06571829d764)
