@@ -10,4 +10,4 @@
 
 **Outros**
 
-[exemplo de implantação nginx](https://raw.githubusercontent.com/kubernetes/website/master/content/en/examples/application/nginx-app.yaml) - [[TOP]]<br>
+[Exemplo de implantação nginx](https://raw.githubusercontent.com/kubernetes/website/master/content/en/examples/application/nginx-app.yaml) - [[base]] - [[TOP]]<br>
