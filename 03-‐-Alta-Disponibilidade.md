@@ -15,6 +15,8 @@
 [????]() <br>
 [????]() <br>
 
+Exibir configurações do HPA: watch kubectl get hpa <br>
+
 **Autoscaling Workloads**
 
 [Doc Geral](https://kubernetes.io/docs/concepts/workloads/autoscaling/) <br>
