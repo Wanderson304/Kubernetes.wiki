@@ -6,6 +6,7 @@
 [Comandos úteis e mais usados no Kubernetes](https://medium.com/totvsdevelopers/comandos-uteis-e-mais-usados-no-kubernetes-cc764f1a9450) - [[TOP]] <br>
 [Comandos chaves do Kubernetes](https://www.linkedin.com/posts/urbano-neto_kubernetes-key-commands-map-this-is-not-activity-7312783633587560452-28_g?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]] <br>
 [Kubernetes Cheatsheet](https://www.linkedin.com/posts/ahmedalibutt_kubernetes-cheatsheet-activity-7311258279387578368-P0ld?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]] <br>
+[Delete Kubernetes Deployments With kubectl](https://www.warp.dev/terminus/delete-kubernetes-deployments-with-kubectl?gad_source=1&gad_campaignid=21610894043&gbraid=0AAAAAoTBvvrpOVuzgwDdRGfK_ob5hnTou&gclid=Cj0KCQjwlYHBBhD9ARIsALRu09o0Di5bFG4HtM2x8DSboT0KFQ7T-hcJ6LYvhJu_hGm1wOrEjagv8egaAnvEEALw_wcB) <br>
 
 **Comandos**
 
