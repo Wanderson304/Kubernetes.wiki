@@ -41,7 +41,6 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 2.4 - [Tutorial do Kubernetes para 2024: Aprendendo os fundamentos do gerenciamento eficaz de contêineres](https://www.hostinger.com/tutorials/kubernetes-tutorial?ppc_campaign=google_search_generic_hosting_all&bidkw=defaultkeyword&lo=9100141&gad_source=1&gclid=Cj0KCQjw5cOwBhCiARIsAJ5njuYOraMrD9CcGWRGUiYyCA2XsaINu3qBi9knKm4Suv6bYMw62eloMMsaAkRJEALw_wcB) <br>
 2.5 - [Kubernetes do Zero a Produção](https://www.youtube.com/watch?v=oxWEVQP5_Rg) <br>
 3 - [LIVE - SUPER AULÃO DESCOMPLICANDO O KUBERNETES](https://www.youtube.com/watch?v=zz1p3gjyHgc) <br>
-4 - [KUBERNETES 2021 - De NOVATO a PRO! (CURSO COMPLETO)](https://www.youtube.com/watch?v=DCoBcpOA7W4)<br>
 5 - [Kubernetes: Colocando dois microservices em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs)<br>
 
 7.0 - [DevOps Ninja: Docker, Kubernetes e Rancher](https://www.udemy.com/course/devops-mao-na-massa-docker-kubernetes-rancher/) - [[Maratonar de Sexta a Domingo]]<br>
