@@ -42,6 +42,7 @@ Siga para certificação - [Introduction to Kubernetes (LFS158)](https://github.
 2.5 - [Kubernetes do Zero a Produção](https://www.youtube.com/watch?v=oxWEVQP5_Rg) <br>
 3 - [LIVE - SUPER AULÃO DESCOMPLICANDO O KUBERNETES](https://www.youtube.com/watch?v=zz1p3gjyHgc) <br>
 5 - [Kubernetes: Colocando dois microservices em produção](https://www.youtube.com/watch?v=R6I8I0iBnRs)<br>
+6 - [Jenkins: CI/CD com Gitflow no Kubernetes](https://www.udemy.com/course/jenkins-cicd-com-gitflow-no-kubernetes/?couponCode=KEEPLEARNINGBR) <br>
 
 7.0 - [DevOps Ninja: Docker, Kubernetes e Rancher](https://www.udemy.com/course/devops-mao-na-massa-docker-kubernetes-rancher/) - [[Maratonar de Sexta a Domingo]]<br>
 7.1 - [Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=ST22MT240325G3) <br>
