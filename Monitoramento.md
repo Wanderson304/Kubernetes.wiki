@@ -17,6 +17,7 @@
 **Outros**
 
 [Modelo Monitor Kubernetes](https://github.com/dotdc/grafana-dashboards-kubernetes) - [[TOP]] <br>
+[A Hands-On Guide to Kubernetes Monitoring Using Prometheus & Grafana🛠️](https://medium.com/@muppedaanvesh/a-hands-on-guide-to-kubernetes-monitoring-using-prometheus-grafana-%EF%B8%8F-b0e00b1ae039) <br>
 
 
 
