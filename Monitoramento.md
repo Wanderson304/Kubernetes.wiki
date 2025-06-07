@@ -14,6 +14,10 @@
 [Configure Liveness, Readiness and Startup Probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/#define-startup-probes) <br>
 [Kubernetes (K8s - Parte 15) - Como usar o Readiness e o Liveness Probe no seu projeto de devops](https://www.youtube.com/watch?v=brQh8bjXL9Q)<br>
 
+**Outros**
+
+[Modelo Monitor Kubernetes](https://github.com/dotdc/grafana-dashboards-kubernetes) - [[TOP]] <br>
+
 
 
 
