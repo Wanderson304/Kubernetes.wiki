@@ -14,6 +14,7 @@ Associado a [Services](https://github.com/Wanderson304/Kubernetes/wiki/SVC-%E2%8
 [Como usar Forward Ports In Kubernetes](https://www.warp.dev/terminus/forward-ports-in-kubernetes?gad_source=1&gclid=Cj0KCQiA8q--BhDiARIsAP9tKI2iXL0I8aaBrJ6kDIvEJIYoKalCkWKvioPBAHik5Cjo2YOGal1nZ58aAvEiEALw_wcB) - Acessar app de fora do Host local <br>
 [Como usar Forward Ports In Kubernetes II](https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/) - Acessar app de fora do Host local <br>
 [kubectl port-forward deve permitir vinculação/escuta de outras interfaces](https://github.com/kubernetes/kubernetes/issues/36152) <br>
+[Expor um serviço para Web](https://web.dio.me/track/formacao-kubernetes/course/b1c83616-8c3f-49e1-a1b3-4c2c3ee0f33e/learning/9021f207-5d76-4d1f-bf76-6c8304d83b1a?autoplay=1) <br>
 
 **CNI** <br>
 [Doc Geral](https://kubernetes.io/pt-br/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/) <br>
