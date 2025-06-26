@@ -4,6 +4,7 @@
 
 [Kubernetes - Deixando o Pod mais robusto com Liveness, Readiness e Startup Probes](https://www.youtube.com/watch?v=WzQbGuVNr7c&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=4) <br>
 [Webinar Monitoramento de kubernetes com Zabbix](https://www.youtube.com/watch?v=cLu9dk9DmqQ) <br>
+[Monitorando Logs no Kubernetes com Grafana Loki](https://www.youtube.com/watch?v=7Nkv13NrMNA) <br>
 
 
 **Readinesse Liveness**
