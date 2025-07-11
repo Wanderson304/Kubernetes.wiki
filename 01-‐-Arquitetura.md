@@ -11,8 +11,8 @@
 [Curso Kubernetes - Arquitetura do kubernetes](https://www.youtube.com/watch?v=cHvCURegGC8) <br>
 [Arquitetura do Kubernetes: Plano de controle, plano de dados e 11 componentes principais explicados](https://www.youtube.com/watch?v=NMkejPu9xrc) <br>
 
-Taxonomia de tag para criação de Deploy:
-<img width="679" height="229" alt="image" src="https://github.com/user-attachments/assets/8037bab7-ffab-4098-a8bf-fe9f124914e8" />
+Taxonomia de tag para criação de Deploy: <br>
+<img width="679" height="229" alt="image" src="https://github.com/user-attachments/assets/8037bab7-ffab-4098-a8bf-fe9f124914e8" /> <br>
 Fonte [
 Dio - Curso de Kuberntes](https://web.dio.me/track/formacao-kubernetes/course/criando-imagens-personalizadas-com-o-docker/learning/7d60e114-dfd0-4144-a777-add8dfdbadfe?autoplay=1) <br>
 
