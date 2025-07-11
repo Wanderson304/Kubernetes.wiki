@@ -17,14 +17,14 @@ Fonte [
 Dio - Curso de Kuberntes](https://web.dio.me/track/formacao-kubernetes/course/criando-imagens-personalizadas-com-o-docker/learning/7d60e114-dfd0-4144-a777-add8dfdbadfe?autoplay=1) <br>
 
 ![image](https://github.com/user-attachments/assets/48e48e44-7257-4328-a048-31591cad51aa) <br>
-Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br>
+Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br><br>
 
 ![image](https://github.com/user-attachments/assets/a4e89130-7cfe-4f86-ade1-7a37e8efb599) <br>
-Fonte [Linux Fundation](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-architecture-1/kubernetes-architecture?page=1) <br>
+Fonte [Linux Fundation](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-architecture-1/kubernetes-architecture?page=1) <br><br>
 
 ![image](https://github.com/user-attachments/assets/f2fac6ba-49e6-484b-9948-042e4a957099)
 Fonte [
-Prof. Gustavo Leitão](https://www.youtube.com/watch?v=rX2HqBlqZvE&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=10) <br>
+Prof. Gustavo Leitão](https://www.youtube.com/watch?v=rX2HqBlqZvE&list=PLyScRVRVdr6X9ulCNbVAsaggKBabNjELi&index=10) <br><br>
 
 **Modelos de arquiteturas**
 
