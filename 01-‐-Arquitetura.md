@@ -11,13 +11,13 @@
 [Curso Kubernetes - Arquitetura do kubernetes](https://www.youtube.com/watch?v=cHvCURegGC8) <br>
 [Arquitetura do Kubernetes: Plano de controle, plano de dados e 11 componentes principais explicados](https://www.youtube.com/watch?v=NMkejPu9xrc) <br>
 
-![image](https://github.com/user-attachments/assets/48e48e44-7257-4328-a048-31591cad51aa) <br>
-Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br>
-
 Taxonomia de tag para criação de Deploy:
 <img width="679" height="229" alt="image" src="https://github.com/user-attachments/assets/8037bab7-ffab-4098-a8bf-fe9f124914e8" />
 Fonte [
 Dio - Curso de Kuberntes](https://web.dio.me/track/formacao-kubernetes/course/criando-imagens-personalizadas-com-o-docker/learning/7d60e114-dfd0-4144-a777-add8dfdbadfe?autoplay=1) <br>
+
+![image](https://github.com/user-attachments/assets/48e48e44-7257-4328-a048-31591cad51aa) <br>
+Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br>
 
 ![image](https://github.com/user-attachments/assets/a4e89130-7cfe-4f86-ade1-7a37e8efb599) <br>
 Fonte [Linux Fundation](https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes/kubernetes-architecture-1/kubernetes-architecture?page=1) <br>
