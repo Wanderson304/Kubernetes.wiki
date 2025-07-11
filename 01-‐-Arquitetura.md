@@ -14,7 +14,7 @@
 Taxonomia de tag para criação de Deploy: <br>
 <img width="679" height="229" alt="image" src="https://github.com/user-attachments/assets/8037bab7-ffab-4098-a8bf-fe9f124914e8" /> <br>
 Fonte [
-Dio - Curso de Kuberntes](https://web.dio.me/track/formacao-kubernetes/course/criando-imagens-personalizadas-com-o-docker/learning/7d60e114-dfd0-4144-a777-add8dfdbadfe?autoplay=1) <br>
+Dio - Curso de Kuberntes](https://web.dio.me/track/formacao-kubernetes/course/criando-imagens-personalizadas-com-o-docker/learning/7d60e114-dfd0-4144-a777-add8dfdbadfe?autoplay=1) <br><br>
 
 ![image](https://github.com/user-attachments/assets/48e48e44-7257-4328-a048-31591cad51aa) <br>
 Fonte [Natalia Granato](https://dev.to/nataliagranato/kubernetes-vanilla-em-instancias-ec2-12lo) <br><br>
